@@ -1,0 +1,1333 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.30)  30 MAR 2026 10:08
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**"c:/Users/Wilco.Sievers/OneDrive - 4Sight Holdings Ltd/Documents/GitHub/Latex/4sight-learning-notes/main.tex"
+(c:/Users/Wilco.Sievers/OneDrive - 4Sight Holdings Ltd/Documents/GitHub/Latex/4sight-learning-notes/main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/base\size10.clo
+File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count275
+\c@section=\count276
+\c@subsection=\count277
+\c@subsubsection=\count278
+\c@paragraph=\count279
+\c@subparagraph=\count280
+\c@figure=\count281
+\c@table=\count282
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks17
+\inpenc@posthook=\toks18
+) (Style/UCT_Style.sty (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/isodate\isodate.sty
+Package: isodate 2010/01/03 v2.30 Print dates with different formats (HH)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/substr\substr.sty
+Package: substr 2009/10/20 v1.2 Handle substrings
+\c@su@anzahl=\count283
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/isodate\english.idf
+File: english.idf 2010/01/03 v2.30 Language definitions for isodate package (HH)
+
+Define commands for English date format
+)
+\c@iso@tmpmonth=\count284
+\c@iso@yeartwo=\count285
+\c@iso@slash=\count286
+\c@iso@minus=\count287
+\c@iso@dot=\count288
+\c@iso@@slash=\count289
+\c@iso@@minus=\count290
+\c@iso@@dot=\count291
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/titlepic\titlepic.sty
+Package: titlepic 2017/03/14 1.2 Package to display a picture on the title page
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\enitkv@toks@=\toks19
+\labelindent=\skip51
+\enit@outerparindent=\dimen149
+\enit@toks=\toks20
+\enit@inbox=\box53
+\enit@count@id=\count292
+\enitdp@description=\count293
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.sty (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks21
+)
+\lst@mode=\count294
+\lst@gtempboxa=\box54
+\lst@token=\toks22
+\lst@length=\count295
+\lst@currlwidth=\dimen150
+\lst@column=\count296
+\lst@pos=\count297
+\lst@lostspace=\dimen151
+\lst@width=\dimen152
+\lst@newlines=\count298
+\lst@lineno=\count299
+\lst@maxwidth=\dimen153
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.sty
+File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+\c@lstnumber=\count300
+\lst@skipnumbers=\count301
+\lst@framebox=\box55
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg
+File: listings.cfg 2025/11/14 1.11b listings configuration
+))
+Package: listings 2025/11/14 1.11b (Carsten Heinz)
+
+==> First Aid for listings.sty no longer applied!
+    Expected:
+        2024/09/23 1.10c (Carsten Heinz)
+    but found:
+        2025/11/14 1.11b (Carsten Heinz)
+    so I'm assuming it got fixed.
+(C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/graphics\dvipsnam.def
+File: dvipsnam.def 2016/06/17 v3.0m Driver-dependent file (DPC,SPQR)
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/extarrows\extarrows.sty
+Package: extarrows 2020/03/12 v1.2.0 Some extensible arrows
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip52
+
+For additional information on amsmath, use the `?' option.
+(C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks23
+\ex@=\dimen154
+)) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen155
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count302
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count303
+\leftroot@=\count304
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count305
+\DOTSCASE@=\count306
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box56
+\strutbox@=\box57
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen156
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count307
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count308
+\dotsspace@=\muskip17
+\c@parentequation=\count309
+\dspbrk@lvl=\count310
+\tag@help=\toks24
+\row@=\count311
+\column@=\count312
+\maxfields@=\count313
+\andhelp@=\toks25
+\eqnshift@=\dimen157
+\alignsep@=\dimen158
+\tagshift@=\dimen159
+\tagwidth@=\dimen160
+\totwidth@=\dimen161
+\lineht@=\dimen162
+\@envbody=\toks26
+\multlinegap=\skip53
+\multlinetaggap=\skip54
+\mathdisplay@stack=\toks27
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+)) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\courier.sty
+Package: courier 2020/03/25 PSNFSS-v9.3 (WaS) 
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/siunitx\siunitx.sty
+Package: siunitx 2026-03-26 v3.5.1 A comprehensive (SI) units package
+\l__siunitx_number_uncert_offset_int=\count314
+\l__siunitx_number_exponent_fixed_int=\count315
+\l__siunitx_number_min_decimal_int=\count316
+\l__siunitx_number_min_integer_int=\count317
+\l__siunitx_number_round_precision_int=\count318
+\l__siunitx_number_lower_threshold_int=\count319
+\l__siunitx_number_upper_threshold_int=\count320
+\l__siunitx_number_group_first_int=\count321
+\l__siunitx_number_group_size_int=\count322
+\l__siunitx_number_group_min_int=\count323
+\l__siunitx_number_group_minimum_int=\count324
+\l__siunitx_compound_count_int=\count325
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/translations\translations.sty
+Package: translations 2022/02/05 v1.12 internationalization of LaTeX2e packages (CN)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count326
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+))
+\l__siunitx_table_tmp_box=\box58
+\l__siunitx_table_tmp_dim=\dimen163
+\l__siunitx_table_column_width_dim=\dimen164
+\l__siunitx_table_integer_box=\box59
+\l__siunitx_table_decimal_box=\box60
+\l__siunitx_table_uncert_box=\box61
+\l__siunitx_table_before_box=\box62
+\l__siunitx_table_after_box=\box63
+\l__siunitx_table_before_dim=\dimen165
+\l__siunitx_table_carry_dim=\dimen166
+\l__siunitx_unit_tmp_int=\count327
+\l__siunitx_unit_position_int=\count328
+\l__siunitx_unit_total_int=\count329
+\l__siunitx_sexagesimal_tmp_dim=\dimen167
+\l__siunitx_sexagesimal_marker_box=\box64
+\l__siunitx_sexagesimal_unit_box=\box65
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen168
+\ar@mcellbox=\box66
+\extrarowheight=\dimen169
+\NC@list=\toks28
+\extratabsurround=\skip55
+\backup@length=\skip56
+\ar@cellbox=\box67
+)) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/base\makeidx.sty
+Package: makeidx 2021/10/04 v1.0m Standard LaTeX package
+)
+\@indexfile=\write3
+\openout3 = `main.idx'.
+
+
+Writing index file main.idx
+(C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/tools\multicol.sty
+Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
+\c@tracingmulticols=\count330
+\mult@box=\box68
+\multicol@leftmargin=\dimen170
+\c@unbalance=\count331
+\c@collectmore=\count332
+\doublecol@number=\count333
+\multicoltolerance=\count334
+\multicolpretolerance=\count335
+\full@width=\dimen171
+\page@free=\dimen172
+\premulticols=\dimen173
+\postmulticols=\dimen174
+\multicolsep=\skip57
+\multicolbaselineskip=\skip58
+\partial@page=\box69
+\last@line=\box70
+\mc@boxedresult=\box71
+\maxbalancingoverflow=\dimen175
+\mult@rightbox=\box72
+\mult@grightbox=\box73
+\mult@firstbox=\box74
+\mult@gfirstbox=\box75
+\@tempa=\box76
+\@tempa=\box77
+\@tempa=\box78
+\@tempa=\box79
+\@tempa=\box80
+\@tempa=\box81
+\@tempa=\box82
+\@tempa=\box83
+\@tempa=\box84
+\@tempa=\box85
+\@tempa=\box86
+\@tempa=\box87
+\@tempa=\box88
+\@tempa=\box89
+\@tempa=\box90
+\@tempa=\box91
+\@tempa=\box92
+\@tempa=\box93
+\@tempa=\box94
+\@tempa=\box95
+\@tempa=\box96
+\@tempa=\box97
+\@tempa=\box98
+\@tempa=\box99
+\@tempa=\box100
+\@tempa=\box101
+\@tempa=\box102
+\@tempa=\box103
+\@tempa=\box104
+\@tempa=\box105
+\@tempa=\box106
+\@tempa=\box107
+\@tempa=\box108
+\@tempa=\box109
+\@tempa=\box110
+\@tempa=\box111
+\c@minrows=\count336
+\c@columnbadness=\count337
+\c@finalcolumnbadness=\count338
+\last@try=\dimen176
+\multicolovershoot=\dimen177
+\multicolundershoot=\dimen178
+\mult@nat@firstbox=\box112
+\colbreak@box=\box113
+\mc@col@check@num=\count339
+\g__mc_curr_col_int=\count340
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
+Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
+\multirow@colwidth=\skip59
+\multirow@cntb=\count341
+\multirow@dima=\skip60
+\bigstrutjot=\dimen179
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.sty
+Package: titlesec 2025/01/04 v2.17 Sectioning titles
+\ttl@box=\box114
+\beforetitleunit=\skip61
+\aftertitleunit=\skip62
+\ttl@plus=\dimen180
+\ttl@minus=\dimen181
+\ttl@toksa=\toks29
+\titlewidth=\dimen182
+\titlewidthlast=\dimen183
+\titlewidthfirst=\dimen184
+)
+\c@subsubsubsection=\count342
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
+Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
+\LTleft=\skip63
+\LTright=\skip64
+\LTpre=\skip65
+\LTpost=\skip66
+\LTchunksize=\count343
+\LTcapwidth=\dimen185
+\LT@head=\box115
+\LT@firsthead=\box116
+\LT@foot=\box117
+\LT@lastfoot=\box118
+\LT@gbox=\box119
+\LT@cols=\count344
+\LT@rows=\count345
+\c@LT@tables=\count346
+\c@LT@chunks=\count347
+\LT@p@ftn=\toks30
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen186
+\lightrulewidth=\dimen187
+\cmidrulewidth=\dimen188
+\belowrulesep=\dimen189
+\belowbottomsep=\dimen190
+\aboverulesep=\dimen191
+\abovetopsep=\dimen192
+\cmidrulesep=\dimen193
+\cmidrulekern=\dimen194
+\defaultaddspace=\dimen195
+\@cmidla=\count348
+\@cmidlb=\count349
+\@aboverulesep=\dimen196
+\@belowrulesep=\dimen197
+\@thisruleclass=\count350
+\@lastruleclass=\count351
+\@thisrulewidth=\dimen198
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+)
+\Gin@req@height=\dimen199
+\Gin@req@width=\dimen256
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count352
+\float@exts=\toks31
+\float@box=\box120
+\@float@everytoks=\toks32
+\@floatcapt=\box121
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/caption\subcaption.sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen257
+\captionmargin=\dimen258
+\caption@leftmargin=\dimen259
+\caption@rightmargin=\dimen260
+\caption@width=\dimen261
+\caption@indent=\dimen262
+\caption@parindent=\dimen263
+\caption@hangindent=\dimen264
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count353
+\c@continuedfloat=\count354
+Package caption Info: float package is loaded.
+Package caption Info: listings package is loaded.
+Package caption Info: longtable package is loaded.
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+))
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count355
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count356
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2026-01-29 v7.01p Hypertext links for LaTeX
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count357
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
+)
+\@linkdim=\dimen265
+\Hy@linkcounter=\count358
+\Hy@pagecounter=\count359
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2026-01-29 v7.01p Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count360
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2026-01-29 v7.01p Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Option `draft' set `true' on input line 4072.
+Package hyperref Info: Option `plainpages' set `false' on input line 4072.
+Package hyperref Info: Option `pdfpagelabels' set `true' on input line 4072.
+Package hyperref Info: Option `colorlinks' set `false' on input line 4072.
+Package hyperref Info: Hyper figures OFF on input line 4201.
+Package hyperref Info: Link nesting OFF on input line 4206.
+Package hyperref Info: Hyper index ON on input line 4209.
+Package hyperref Info: Plain pages OFF on input line 4216.
+Package hyperref Info: Backreferencing OFF on input line 4221.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4468.
+\c@Hy@tempcnt=\count361
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4807.
+\XeTeXLinkMargin=\dimen266
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
+))
+\Fld@menulength=\count362
+\Field@Width=\dimen267
+\Fld@charsize=\dimen268
+Package hyperref Info: Hyper figures OFF on input line 6084.
+Package hyperref Info: Link nesting OFF on input line 6089.
+Package hyperref Info: Hyper index ON on input line 6092.
+Package hyperref Info: backreferencing OFF on input line 6099.
+Package hyperref Info: Link coloring OFF on input line 6104.
+Package hyperref Info: Link coloring with OCG OFF on input line 6109.
+Package hyperref Info: PDF/A mode OFF on input line 6114.
+\Hy@abspage=\count363
+\c@Item=\count364
+\c@Hfootnote=\count365
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2026-01-29 v7.01p Hyperref driver for pdfTeX
+\Fld@listcount=\count366
+\c@bookmark@seq@number=\count367
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfilecheck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
+)
+\Hy@SectionHShift=\skip67
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/graphics\rotating.sty
+Package: rotating 2025/01/14 v2.16e rotated objects in LaTeX
+\c@r@tfl@t=\count368
+\rotFPtop=\skip68
+\rotFPbot=\skip69
+\rot@float@box=\box122
+\rot@mess@toks=\toks33
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape.sty
+Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape-nometadata.sty
+Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PDF (HO)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/graphics\lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
+)) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/tools\xspace.sty
+Package: xspace 2014/10/28 v1.13 Space after command names (DPC,MH)
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/parskip\parskip.sty
+Package: parskip 2021-03-14 v2.0h non-zero parskip adjustments
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/nomencl\nomencl.sty
+Package: nomencl 2021/11/10 v5.6 Nomenclature package
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/xkeyval\xkeyval.sty
+Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkeyval.tex (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkvutils.tex
+\XKV@toks=\toks34
+\XKV@tempa@toks=\toks35
+)
+\XKV@depth=\count369
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+)) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\tocbasic.sty
+Package: tocbasic 2026/02/02 v3.49.2 KOMA-Script package (handling toc-files)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrbase.sty
+Package: scrbase 2026/02/02 v3.49.2 KOMA-Script package (KOMA-Script-independent basics and keyval usage)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlfile.sty
+Package: scrlfile 2026/02/02 v3.49.2 KOMA-Script package (file load hooks)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlfile-hook.sty
+Package: scrlfile-hook 2026/02/02 v3.49.2 KOMA-Script package (using LaTeX hooks)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlogo.sty
+Package: scrlogo 2026/02/02 v3.49.2 KOMA-Script package (logo)
+)))
+Applying: [2021/05/01] Usage of raw or classic option list on input line 254.
+Already applied: [0000/00/00] Usage of raw or classic option list on input line 370.
+)
+\scr@dte@tocline@numberwidth=\skip70
+\scr@dte@tocline@numbox=\box123
+)
+Package tocbasic Info: omitting babel extension for `nlo'
+(tocbasic)             because of missing \bbl@set@language on input line 187.
+Package tocbasic Info: omitting babel extension for `nls'
+(tocbasic)             because of missing \bbl@set@language on input line 188.
+\nomlabelwidth=\dimen269
+\nom@tempdim=\dimen270
+\nomitemsep=\skip71
+)
+\@nomenclaturefile=\write4
+\openout4 = `main.nlo'.
+
+Package nomencl Info: Writing nomenclature file main.nlo on input line 117.
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.sty
+Package: biblatex 2025/07/10 v3.21 programmable bibliographies (PK/MW)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/logreq\logreq.sty
+Package: logreq 2010/08/04 v1.0 xml request logger
+\lrq@indent=\count370
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/logreq\logreq.def
+File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
+))
+\c@tabx@nest=\count371
+\c@listtotal=\count372
+\c@listcount=\count373
+\c@liststart=\count374
+\c@liststop=\count375
+\c@citecount=\count376
+\c@citetotal=\count377
+\c@multicitecount=\count378
+\c@multicitetotal=\count379
+\c@instcount=\count380
+\c@maxnames=\count381
+\c@minnames=\count382
+\c@maxitems=\count383
+\c@minitems=\count384
+\c@citecounter=\count385
+\c@maxcitecounter=\count386
+\c@savedcitecounter=\count387
+\c@uniquelist=\count388
+\c@uniquename=\count389
+\c@refsection=\count390
+\c@refsegment=\count391
+\c@maxextratitle=\count392
+\c@maxextratitleyear=\count393
+\c@maxextraname=\count394
+\c@maxextradate=\count395
+\c@maxextraalpha=\count396
+\c@abbrvpenalty=\count397
+\c@highnamepenalty=\count398
+\c@lownamepenalty=\count399
+\c@maxparens=\count400
+\c@parenlevel=\count401
+\blx@tempcnta=\count402
+\blx@tempcntb=\count403
+\blx@tempcntc=\count404
+\c@blx@maxsection=\count405
+\blx@maxsegment@0=\count406
+\blx@notetype=\count407
+\blx@parenlevel@text=\count408
+\blx@parenlevel@foot=\count409
+\blx@sectionciteorder@0=\count410
+\blx@sectionciteorderinternal@0=\count411
+\blx@entrysetcounter=\count412
+\blx@biblioinstance=\count413
+\labelnumberwidth=\skip72
+\labelalphawidth=\skip73
+\biblabelsep=\skip74
+\bibitemsep=\skip75
+\bibnamesep=\skip76
+\bibinitsep=\skip77
+\bibparsep=\skip78
+\bibhang=\skip79
+\blx@bcfin=\read2
+\blx@bcfout=\write5
+\blx@langwohyphens=\language79
+\c@mincomprange=\count414
+\c@maxcomprange=\count415
+\c@mincompwidth=\count416
+Package biblatex Info: Trying to load biblatex default data model...
+Package biblatex Info: ... file 'blx-dm.def' found.
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-dm.def
+File: blx-dm.def 2025/07/10 v3.21 biblatex datamodel (PK/MW)
+)
+Package biblatex Info: Trying to load biblatex style data model...
+Package biblatex Info: ... file 'authoryear.dbx' not found.
+Package biblatex Info: Trying to load biblatex custom data model...
+Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
+\c@afterword=\count417
+\c@savedafterword=\count418
+\c@annotator=\count419
+\c@savedannotator=\count420
+\c@author=\count421
+\c@savedauthor=\count422
+\c@bookauthor=\count423
+\c@savedbookauthor=\count424
+\c@commentator=\count425
+\c@savedcommentator=\count426
+\c@editor=\count427
+\c@savededitor=\count428
+\c@editora=\count429
+\c@savededitora=\count430
+\c@editorb=\count431
+\c@savededitorb=\count432
+\c@editorc=\count433
+\c@savededitorc=\count434
+\c@foreword=\count435
+\c@savedforeword=\count436
+\c@holder=\count437
+\c@savedholder=\count438
+\c@introduction=\count439
+\c@savedintroduction=\count440
+\c@namea=\count441
+\c@savednamea=\count442
+\c@nameb=\count443
+\c@savednameb=\count444
+\c@namec=\count445
+\c@savednamec=\count446
+\c@translator=\count447
+\c@savedtranslator=\count448
+\c@shortauthor=\count449
+\c@savedshortauthor=\count450
+\c@shorteditor=\count451
+\c@savedshorteditor=\count452
+\c@labelname=\count453
+\c@savedlabelname=\count454
+\c@institution=\count455
+\c@savedinstitution=\count456
+\c@lista=\count457
+\c@savedlista=\count458
+\c@listb=\count459
+\c@savedlistb=\count460
+\c@listc=\count461
+\c@savedlistc=\count462
+\c@listd=\count463
+\c@savedlistd=\count464
+\c@liste=\count465
+\c@savedliste=\count466
+\c@listf=\count467
+\c@savedlistf=\count468
+\c@location=\count469
+\c@savedlocation=\count470
+\c@organization=\count471
+\c@savedorganization=\count472
+\c@origlocation=\count473
+\c@savedoriglocation=\count474
+\c@origpublisher=\count475
+\c@savedorigpublisher=\count476
+\c@publisher=\count477
+\c@savedpublisher=\count478
+\c@language=\count479
+\c@savedlanguage=\count480
+\c@origlanguage=\count481
+\c@savedoriglanguage=\count482
+\c@pageref=\count483
+\c@savedpageref=\count484
+\shorthandwidth=\skip80
+\shortjournalwidth=\skip81
+\shortserieswidth=\skip82
+\shorttitlewidth=\skip83
+\shortauthorwidth=\skip84
+\shorteditorwidth=\skip85
+\locallabelnumberwidth=\skip86
+\locallabelalphawidth=\skip87
+\localshorthandwidth=\skip88
+\localshortjournalwidth=\skip89
+\localshortserieswidth=\skip90
+\localshorttitlewidth=\skip91
+\localshortauthorwidth=\skip92
+\localshorteditorwidth=\skip93
+Package biblatex Info: Trying to load compatibility code...
+Package biblatex Info: ... file 'blx-compat.def' found.
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-compat.def
+File: blx-compat.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
+)
+Package biblatex Info: Trying to load generic definitions...
+Package biblatex Info: ... file 'biblatex.def' found.
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.def
+File: biblatex.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
+\c@textcitecount=\count485
+\c@textcitetotal=\count486
+\c@textcitemaxnames=\count487
+\c@biburlbigbreakpenalty=\count488
+\c@biburlbreakpenalty=\count489
+\c@biburlnumpenalty=\count490
+\c@biburlucpenalty=\count491
+\c@biburllcpenalty=\count492
+\biburlbigskip=\muskip19
+\biburlnumskip=\muskip20
+\biburlucskip=\muskip21
+\biburllcskip=\muskip22
+\c@smartand=\count493
+)
+Package biblatex Info: Trying to load natbib compatibility...
+Package biblatex Info: ... file 'blx-natbib.def' found.
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-natbib.def
+File: blx-natbib.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
+Package biblatex Info: Delimiter 'nameyeardelim' in context '' already defined, overwriting.
+)
+Package biblatex Info: Trying to load bibliography style 'authoryear'...
+Package biblatex Info: ... file 'authoryear.bbx' found.
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/bbx\authoryear.bbx
+File: authoryear.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
+Package biblatex Info: Trying to load bibliography style 'standard'...
+Package biblatex Info: ... file 'standard.bbx' found.
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/bbx\standard.bbx
+File: standard.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
+\c@bbx:relatedcount=\count494
+\c@bbx:relatedtotal=\count495
+))
+Package biblatex Info: Trying to load citation style 'authoryear'...
+Package biblatex Info: ... file 'authoryear.cbx' found.
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/cbx\authoryear.cbx
+File: authoryear.cbx 2025/07/10 v3.21 biblatex citation style (PK/MW)
+Package biblatex Info: Redefining '\cite'.
+Package biblatex Info: Redefining '\parencite'.
+Package biblatex Info: Redefining '\footcite'.
+Package biblatex Info: Redefining '\footcitetext'.
+Package biblatex Info: Redefining '\smartcite'.
+Package biblatex Info: Redefining '\textcite'.
+Package biblatex Info: Redefining '\textcites'.
+)
+Package biblatex Info: Trying to load configuration file...
+Package biblatex Info: ... file 'biblatex.cfg' found.
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.cfg
+File: biblatex.cfg 
+)
+Package biblatex Info: Input encoding 'utf8' detected.
+Package biblatex Info: Document encoding is UTF8 ....
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+Package: expl3 2026-01-19 L3 programming layer (loader) 
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
+File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count496
+))
+Package biblatex Info: ... and expl3
+(biblatex)             2026-01-19 L3 programming layer (loader) 
+(biblatex)             is new enough (at least 2020/04/06),
+(biblatex)             setting 'casechanger=expl3'.
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-case-expl3.sty (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xparse.sty
+Package: xparse 2025-10-09 L3 Experimental document command parser
+)
+Package: blx-case-expl3 2025/07/10 v3.21 expl3 case changing code for biblatex
+)) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/blindtext\blindtext.sty
+Package: blindtext 2012/01/06 V2.0 blindtext-Package
+\c@blindtext=\count497
+\c@Blindtext=\count498
+\c@blind@countparstart=\count499
+\blind@countxx=\count500
+\blindtext@numBlindtext=\count501
+\blind@countyy=\count502
+\c@blindlist=\count503
+\c@blindlistlevel=\count504
+\c@blindlist@level=\count505
+\blind@listitem=\count506
+\c@blind@listcount=\count507
+\c@blind@levelcount=\count508
+\blind@mathformula=\count509
+\blind@Mathformula=\count510
+\c@blind@randomcount=\count511
+\c@blind@randommax=\count512
+\c@blind@pangramcount=\count513
+\c@blind@pangrammax=\count514
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/chngcntr\chngcntr.sty
+Package: chngcntr 2018/04/09 v1.1a change counter resetting
+Package chngcntr Info: \counterwithout already defined.
+(chngcntr)             Quitting chngcntr on input line 21.
+)
+\c@cntr_QA=\count515
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/import\import.sty
+Package: import 2020/04/01  v 6.2
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\svgnam.def
+File: svgnam.def 2024/09/29 v3.02 Predefined colors according to SVG 1.1 (UK)
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+\f@nch@headwidth=\skip94
+\f@nch@offset@elh=\skip95
+\f@nch@offset@erh=\skip96
+\f@nch@offset@olh=\skip97
+\f@nch@offset@orh=\skip98
+\f@nch@offset@elf=\skip99
+\f@nch@offset@erf=\skip100
+\f@nch@offset@olf=\skip101
+\f@nch@offset@orf=\skip102
+\f@nch@height=\skip103
+\f@nch@footalignment=\skip104
+\f@nch@widthL=\skip105
+\f@nch@widthC=\skip106
+\f@nch@widthR=\skip107
+\@temptokenb=\toks36
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/lastpage\lastpage.sty
+Package: lastpage 2025/08/14 v2.1h lastpage: 2.09 or 2e? (HMM)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/lastpage\lastpage2e.sty
+Package: lastpage2e 2025/08/14 v2.1h Decide which 2e lastpage version to use (HMM)
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/lastpage\lastpagemodern.sty
+Package: lastpagemodern 2025-08-14 v2.1h Refers to last page's name (HMM; JPG)
+\c@lastpagecount=\count516
+) 
+))
+\nosplitbox=\box124
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/needspace\needspace.sty
+Package: needspace 2025/03/13 v1.3e reserve vertical space
+)
+\smartbox=\box125
+)
+Package translations Info: No language package found. I am going to use `english' as default language. on input line 13.
+\@quotelevel=\count517
+\@quotereset=\count518
+ (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.aux)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 13.
+LaTeX Font Info:    ... okay on input line 13.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 13.
+LaTeX Font Info:    ... okay on input line 13.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 13.
+LaTeX Font Info:    ... okay on input line 13.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 13.
+LaTeX Font Info:    ... okay on input line 13.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 13.
+LaTeX Font Info:    ... okay on input line 13.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 13.
+LaTeX Font Info:    ... okay on input line 13.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 13.
+LaTeX Font Info:    ... okay on input line 13.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 13.
+LaTeX Font Info:    ... okay on input line 13.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 13.
+LaTeX Font Info:    ... okay on input line 13.
+
+isodate: babel.sty, (n)german.sty have not been loaded
+\c@lstlisting=\count519
+Package tocbasic Info: omitting babel extension for `lol'
+(tocbasic)             because of missing \bbl@set@language on input line 13.
+(C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count520
+\scratchdimen=\dimen271
+\scratchbox=\box126
+\nofMPsegments=\count521
+\nofMParguments=\count522
+\everyMPshowfont=\toks37
+\MPscratchCnt=\count523
+\MPscratchDim=\dimen272
+\MPnumerator=\count524
+\makeMPintoPDFobject=\count525
+\everyMPtoPDFconversion=\toks38
+) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+)) (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/translations/dicts\translations-basic-dictionary-english.trsl
+File: translations-basic-dictionary-english.trsl (english translation file `translations-basic-dictionary')
+)
+Package translations Info: loading dictionary `translations-basic-dictionary' for `english'. on input line 13.
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: hyperref package is loaded.
+Package caption Info: rotating package is loaded.
+Package caption Info: End \AtBeginDocument code.
+
+
+Package hyperref Warning: Draft mode on.
+
+Package hyperref Info: Link coloring OFF on input line 13.
+Package biblatex Info: Trying to load language 'english'...
+Package biblatex Info: ... file 'english.lbx' found.
+(C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/lbx\english.lbx
+File: english.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
+)
+Package biblatex Info: Input encoding 'utf8' detected.
+Package biblatex Info: Automatic encoding selection.
+(biblatex)             Assuming data encoding 'utf8'.
+\openout5 = `main.bcf'.
+
+Package biblatex Info: Trying to load bibliographic data...
+Package biblatex Info: ... file 'main.bbl' found.
+ (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.bbl)
+Package biblatex Info: Reference section=0 on input line 13.
+Package biblatex Info: Reference segment=0 on input line 13.
+ (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.toc [1
+
+{C:/Users/Wilco.Sievers/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}])
+\tf@toc=\write6
+\openout6 = `main.toc'.
+
+ [2] (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.lof)
+\tf@lof=\write7
+\openout7 = `main.lof'.
+
+ [3] (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.lot)
+\tf@lot=\write8
+\openout8 = `main.lot'.
+
+ [4] (Chapters/.main.tex (Chapters/LinkedIn-Learning/.main.tex (Chapters/LinkedIn-Learning/six-sigma/.main.tex (Chapters/LinkedIn-Learning/six-sigma/Yellow-belt/.main.tex [5] [6] [7]
+Overfull \hbox (3.35745pt too wide) in paragraph at lines 168--169
+\T1/cmr/m/n/10 no busi-ness. There is fierce com-pe-ti-tion and cus-tomers can eas-ily fall away. |
+ []
+
+[8]
+<Chapters/LinkedIn-Learning/six-sigma/Yellow-belt/Figures/CTQ-Tree.png, id=36, 728.7225pt x 359.54324pt>
+LaTeX Font Info:    Trying to load font information for T1+pcr on input line 196.
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd
+File: t1pcr.fd 2001/06/04 font definitions for T1/pcr.
+) [9{C:/Users/Wilco.Sievers/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
+<Chapters/LinkedIn-Learning/six-sigma/Yellow-belt/Figures/value-stream-management.png, id=44, 847.36575pt x 392.667pt>
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+[10] [11] [12] [13]) [14] (Chapters/LinkedIn-Learning/six-sigma/Green-belt/.main.tex))) (Chapters/any-logic/.main.tex (Chapters/any-logic/In3Days/introduction/.main.tex
+<Chapters/any-logic/In3Days/introduction/Figures/levels_of_abstraction.png, id=61, 504.6855pt x 334.851pt>
+ [15]
+<Chapters/any-logic/In3Days/introduction/Figures/MethodsOfSimulation.png, id=65, 537.207pt x 331.2375pt>
+) (Chapters/any-logic/In3Days/agent-based-modelling/.main.tex
+<Chapters/any-logic/In3Days/agent-based-modelling/Figures/CollectionOfStuff.png, id=66, 690.78075pt x 324.0105pt>
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+[16]
+<Chapters/any-logic/In3Days/agent-based-modelling/Figures/AnyLogic_Control1.png, id=70, 534.19576pt x 434.8245pt>
+<Chapters/any-logic/In3Days/agent-based-modelling/Figures/AnyLogic_Control2.png, id=71, 521.5485pt x 341.47575pt>
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+) (Chapters/any-logic/In3Days/system-dynamics-modelling/.main.tex [17]
+
+LaTeX Warning: Text page 18 contains only floats.
+
+
+Overfull \vbox (4.70654pt too high) has occurred while \output is active []
+
+ [18]) (Chapters/any-logic/In3Days/discrete-event-modelling/.main.tex)) (Chapters/Microsoft/.main.tex (Chapters/Microsoft/power-automate/.main.tex
+<Chapters/Microsoft/power-automate/Figures/power-mining.png, id=78, 691.58376pt x 761.84625pt>
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<Chapters/Microsoft/power-automate/Figures/power-mining-vs-task-mining.png, id=79, 1193.45876pt x 1314.9125pt>
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[19]
+<Chapters//Microsoft//power-automate//Figures/DMAIC.png, id=84, 410.13225pt x 391.4625pt>
+ [20]) (Chapters/Microsoft/KQL/.main.tex
+Overfull \hbox (143.63068pt too wide) in paragraph at lines 1--2
+\T1/cmr/m/n/10 sExample queries for learn-ing the Kusto Query lan-guage in [Azure Data Explorer](https://docs.microsoft.com/en-|
+ []
+
+[21] [22] [23]
+Overfull \hbox (69.0pt too wide) in paragraph at lines 78--78
+[]\T1/pcr/m/n/10 | where timestamp between (datetime(2019-01-01T00:01:24.615Z)..now())[] |
+ []
+
+
+Overfull \hbox (87.0pt too wide) in paragraph at lines 93--93
+[]\T1/pcr/m/n/10 | where TimeGenerated >= ago(1h) and CounterName == "Bytes Received/sec"[] |
+ []
+
+
+Overfull \hbox (93.0pt too wide) in paragraph at lines 100--100
+[]\T1/pcr/m/n/10 | where TimeGenerated >= ago(1h) and (CounterName == "Bytes Received/sec"[] |
+ []
+
+[24] [25] [26]
+Overfull \hbox (33.0pt too wide) in paragraph at lines 256--256
+[]\T1/pcr/m/n/10 | extend ObjectCounter = strcat(ObjectName, " - ", CounterName)[] |
+ []
+
+[27] [28]
+Overfull \hbox (69.0pt too wide) in paragraph at lines 367--367
+[]\T1/pcr/m/n/10 | where CounterName == "Free Megabytes"     // Get the free Megabytes[] |
+ []
+
+
+Overfull \hbox (81.0pt too wide) in paragraph at lines 367--367
+[]        \T1/pcr/m/n/10 and TimeGenerated >= ago(1h)        // ... within the last hour[] |
+ []
+
+
+Overfull \hbox (135.0pt too wide) in paragraph at lines 367--367
+[]\T1/pcr/m/n/10 | project Computer                          // For each return the Computer Name[] |
+ []
+
+
+Overfull \hbox (159.0pt too wide) in paragraph at lines 367--367
+[]        \T1/pcr/m/n/10 , TimeGenerated                     // ...and when the counter was generated[] |
+ []
+
+
+Overfull \hbox (75.0pt too wide) in paragraph at lines 367--367
+[]        \T1/pcr/m/n/10 , CounterName                       // ...and the Counter Name[] |
+ []
+
+
+Overfull \hbox (123.0pt too wide) in paragraph at lines 367--367
+[]        \T1/pcr/m/n/10 , FreeMegaBytes=CounterValue        // ...and rename the counter value[] |
+ []
+
+
+Overfull \hbox (141.0pt too wide) in paragraph at lines 367--367
+[]\T1/pcr/m/n/10 | distinct Computer                         // Now weed out the duplicate rows as[] |
+ []
+
+
+Overfull \hbox (99.0pt too wide) in paragraph at lines 367--367
+[]        \T1/pcr/m/n/10 , CounterName                       // ...the perf table will have[] |
+ []
+
+
+Overfull \hbox (141.0pt too wide) in paragraph at lines 367--367
+[]        \T1/pcr/m/n/10 , FreeMegaBytes                     // ...multiple entries during the day[] |
+ []
+
+
+Overfull \hbox (105.0pt too wide) in paragraph at lines 367--367
+[]\T1/pcr/m/n/10 | top 25 by FreeMegaBytes asc               // Filter to most critical ones[] |
+ []
+
+
+Overfull \hbox (99.0pt too wide) in paragraph at lines 397--397
+[]\T1/pcr/m/n/10 print ago(-1d) // print time tomorrow, -365d gives us a year in the future[] |
+ []
+
+[29]
+Overfull \hbox (69.0pt too wide) in paragraph at lines 461--461
+[]\T1/pcr/m/n/10 | where CounterName == "Avg. Disk sec/Read" and InstanceName =~ "SDA"[] |
+ []
+
+[30]
+Overfull \hbox (153.0pt too wide) in paragraph at lines 469--469
+[]\T1/pcr/m/n/10 | where CounterName == "Avg. Disk sec/Read" and Computer hassuffix "cluster-master"[] |
+ []
+
+
+Overfull \hbox (75.0pt too wide) in paragraph at lines 495--495
+[]\T1/pcr/m/n/10 | where CounterName == "Avg. Disk sec/Read" and InstanceName has "SDA"[] |
+ []
+
+
+Overfull \hbox (120.4419pt too wide) in paragraph at lines 505--506
+[]\T1/cmr/m/n/10 See the [String Op-er-a-tors documentation](https://docs.microsoft.com/en-us/azure/kusto/query/datatypes-|
+ []
+
+[31]
+Overfull \hbox (9.0pt too wide) in paragraph at lines 547--547
+[]\T1/pcr/m/n/10 | parse RenderedDescription with "Event code: " myEventCode[] |
+ []
+
+
+Overfull \hbox (45.0pt too wide) in paragraph at lines 547--547
+[]                                \T1/pcr/m/n/10 " Event message: " myEventMessage[] |
+ []
+
+
+Overfull \hbox (9.0pt too wide) in paragraph at lines 547--547
+[]                                \T1/pcr/m/n/10 " Event time: " myEventTime[] |
+ []
+
+
+Overfull \hbox (63.0pt too wide) in paragraph at lines 547--547
+[]                                \T1/pcr/m/n/10 " Event time (UTC): " myEventTimeUTC[] |
+ []
+
+
+Overfull \hbox (57.0pt too wide) in paragraph at lines 547--547
+[]                                \T1/pcr/m/n/10 " Event sequence: " myEventSequence[] |
+ []
+
+
+Overfull \hbox (219.0pt too wide) in paragraph at lines 547--547
+[]\T1/pcr/m/n/10 | project myEventCode, myEventMessage, myEventTime, myEventTimeUTC, myEventID, myEventSequence[] |
+ []
+
+[32]
+Overfull \hbox (81.0pt too wide) in paragraph at lines 566--566
+[]        \T1/pcr/m/n/10 , TimeSinceStartofYear=( TimeGenerated - datetime(2018-01-01) )[] |
+ []
+
+
+Overfull \hbox (81.0pt too wide) in paragraph at lines 585--585
+[]        \T1/pcr/m/n/10 , TimeSinceStartOfYear=( TimeGenerated - datetime(2018-01-01) )[] |
+ []
+
+
+Overfull \hbox (45.0pt too wide) in paragraph at lines 585--585
+[]\T1/pcr/m/n/10 | extend TimeSinceStartOfYearInHours=( TimeSinceStartOfYear / 1h)[] |
+ []
+
+[33]
+Overfull \hbox (6.00494pt too wide) in paragraph at lines 641--642
+\T1/cmr/m/n/10 Allows us to spec-ify a range of val-ues, be it nu-meric or date-time, to re-trieve. |
+ []
+
+
+Overfull \hbox (123.0pt too wide) in paragraph at lines 655--655
+[]\T1/pcr/m/n/10 | where TimeGenerated between( datetime(2019-04-01) .. datetime(2019-04-03)  )[] |
+ []
+
+[34]
+Overfull \hbox (255.0pt too wide) in paragraph at lines 663--663
+[]\T1/pcr/m/n/10 | where TimeGenerated between( startofday(datetime(2019-04-01)) .. endofday(datetime(2019-04-03))  )[] |
+ []
+
+[35]
+Overfull \hbox (21.0pt too wide) in paragraph at lines 729--729
+[]        \T1/pcr/m/n/10 , AlertStartTime = Extprops["Alert Start Time (UTC)"][] |
+ []
+
+
+Overfull \hbox (9.0pt too wide) in paragraph at lines 729--729
+[]        \T1/pcr/m/n/10 , NonExistentUsers = Extprops["Non-Existent Users"][] |
+ []
+
+
+Overfull \hbox (3.0pt too wide) in paragraph at lines 729--729
+[]        \T1/pcr/m/n/10 , SuccessfulLogins = Extprops["Successful Logins"][] |
+ []
+
+
+Overfull \hbox (57.0pt too wide) in paragraph at lines 729--729
+[]        \T1/pcr/m/n/10 , SuccessfulUserLogons = Extprops["Successful User Logons"][] |
+ []
+
+
+Overfull \hbox (3.0pt too wide) in paragraph at lines 729--729
+[]        \T1/pcr/m/n/10 , FailedUserLogons= Extprops["Failed User Logons"][] |
+ []
+
+
+Overfull \hbox (21.0pt too wide) in paragraph at lines 729--729
+[]        \T1/pcr/m/n/10 , OccuringDataCenter = Extprops["OccuringDatacenter"][] |
+ []
+
+
+Overfull \hbox (21.0pt too wide) in paragraph at lines 754--754
+[]        \T1/pcr/m/n/10 , AlertStartTime = Extprops["Alert Start Time (UTC)"][] |
+ []
+
+
+Overfull \hbox (9.0pt too wide) in paragraph at lines 754--754
+[]        \T1/pcr/m/n/10 , NonExistentUsers = Extprops["Non-Existent Users"][] |
+ []
+
+
+Overfull \hbox (3.0pt too wide) in paragraph at lines 754--754
+[]        \T1/pcr/m/n/10 , SuccessfulLogins = Extprops["Successful Logins"][] |
+ []
+
+
+Overfull \hbox (57.0pt too wide) in paragraph at lines 754--754
+[]        \T1/pcr/m/n/10 , SuccessfulUserLogons = Extprops["Successful User Logons"][] |
+ []
+
+
+Overfull \hbox (3.0pt too wide) in paragraph at lines 754--754
+[]        \T1/pcr/m/n/10 , FailedUserLogons= Extprops["Failed User Logons"][] |
+ []
+
+
+Overfull \hbox (3.0pt too wide) in paragraph at lines 754--754
+[]        \T1/pcr/m/n/10 , OccuringDataCenter = Extprops.OccuringDatacenter[] |
+ []
+
+[36]
+Overfull \hbox (57.0pt too wide) in paragraph at lines 773--773
+[]        \T1/pcr/m/n/10 , format\_datetime(TimeGenerated, "MM/dd/yyyy hh:mm:ss tt")[] |
+ []
+
+
+Overfull \hbox (39.0pt too wide) in paragraph at lines 773--773
+[]        \T1/pcr/m/n/10 , format\_datetime(TimeGenerated, "MM/dd/yyyy HH:MM:ss")[] |
+ []
+
+
+Overfull \hbox (69.0pt too wide) in paragraph at lines 773--773
+[]        \T1/pcr/m/n/10 , format\_datetime(TimeGenerated, "MM/dd/yyyy HH:mm:ss.ffff")[] |
+ []
+
+
+Overfull \hbox (21.0pt too wide) in paragraph at lines 788--788
+[]\T1/pcr/m/n/10 | evaluate activity\_engagement(user\_Id, timestamp, 1d, 28d)[] |
+ []
+
+
+Overfull \hbox (21.0pt too wide) in paragraph at lines 788--788
+[]\T1/pcr/m/n/10 | where timestamp > ago(62d) // remove tail with partial data[] |
+ []
+
+
+Overfull \hbox (261.0pt too wide) in paragraph at lines 794--794
+[]\T1/pcr/m/n/10 | evaluate new\_activity\_metrics(session\_Id, timestamp, startofday(ago(7d)), startofday(now()), 1d)[] |
+ []
+
+
+Overfull \hbox (67.76031pt too wide) in paragraph at lines 796--798
+[]\T1/cmr/m/n/10 New Users, Re-turn-ing and Churned https://docs.microsoft.com/en-us/azure/kusto/query/new-|
+ []
+
+
+Overfull \hbox (375.0pt too wide) in paragraph at lines 800--800
+[]\T1/pcr/m/n/10 T | evaluate new\_activity\_metrics(id, datetime\_column, startofday(ago(30d)), startofday(now()), 1d, dim1, dim2, dim3)[] |
+ []
+
+[37]
+Overfull \hbox (99.0pt too wide) in paragraph at lines 870--870
+[]\T1/pcr/m/n/10 | where timestamp >= startofmonth(now() - timeRange - 2 * monthDefinition)[] |
+ []
+
+
+Overfull \hbox (153.0pt too wide) in paragraph at lines 870--870
+[]\T1/pcr/m/n/10 let churnSeriesWithHllsToInclude = materialize(range d from 0d to timeRange step 1d[] |
+ []
+
+
+Overfull \hbox (3.0pt too wide) in paragraph at lines 870--870
+[]\T1/pcr/m/n/10 | extend LastMonth = Day - monthDefinition - totimespan(R)[] |
+ []
+
+
+Overfull \hbox (225.0pt too wide) in paragraph at lines 870--870
+[]\T1/pcr/m/n/10 | summarize ThisMonth = hll\_merge(ThisMonthHlls), LastMonth = hll\_merge(LastMonthHlls) by Day[] |
+ []
+
+
+Overfull \hbox (237.0pt too wide) in paragraph at lines 870--870
+[]\T1/pcr/m/n/10 | extend ChurnedUsers = -1 * (dcount\_hll(LastMonth) - s1) // Last Months Users - Returning Users[] |
+ []
+
+
+Overfull \hbox (435.0pt too wide) in paragraph at lines 870--870
+[]\T1/pcr/m/n/10 | project Day, ["Active Users"] = s1 + NewUsers, ["Returning Users"] = s1, ["Lost Users"] = ChurnedUsers, ["New Users"] = NewUsers[] |
+ []
+
+
+Overfull \hbox (369.0pt too wide) in paragraph at lines 908--908
+[]\T1/pcr/m/n/10 // Finally, calculate the desired metric for each cohort. In this sample we calculate distinct users but you can change[] |
+ []
+
+[38]
+Overfull \hbox (159.0pt too wide) in paragraph at lines 908--908
+[]\T1/pcr/m/n/10 // this to any other metric that would measure the engagement of the cohort members.[] |
+ []
+
+
+Overfull \hbox (27.0pt too wide) in paragraph at lines 908--908
+[]\T1/pcr/m/n/10 // Calculate the retention percentage for each cohort by weeks[] |
+ []
+
+))) [39] [40] 
+enddocument/afterlastpage (AED): lastpage setting LastPage.
+(c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+ ***********
+Package logreq Info: Writing requests to 'main.run.xml'.
+\openout1 = `main.run.xml'.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 28147 strings out of 467867
+ 570130 string characters out of 5414462
+ 1417135 words of memory out of 5000000
+ 56552 multiletter control sequences out of 15000+600000
+ 642218 words of font info for 70 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 125i,7n,121p,1294b,1561s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\eccc1000.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti0900.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0900.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx0900.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbi1000.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1000.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1728.pk><C:/Users/Wilco.Sievers/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb>
+Output written on "c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.pdf" (40 pages, 203121 bytes).
+PDF statistics:
+ 549 PDF objects out of 1000 (max. 8388607)
+ 0 named destinations out of 1000 (max. 500000)
+ 51 words of extra memory for PDF output out of 10000 (max. 10000000)
+

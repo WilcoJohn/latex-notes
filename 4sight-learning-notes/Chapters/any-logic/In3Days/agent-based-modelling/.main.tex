@@ -1,0 +1,34 @@
+Agent-based models are more demanding than system dynamics and discrete event models.
+
+You may not know how a system behaves, be able to identify its key variables and their dependencies, or recognize a process flow, but you may have insights into how the system’s objects behave. If that is the case, you can start building your model by identifying the objects (agents) and defining their behaviours. Afterward, you may connect the agents you have created and allow them to interact or put them in an environment which has its own dynamics. The system’s global behaviour emerges from many (tens, hundreds, thousands, millions) concurrent individual behaviours.
+
+Agents in an agent-based model may represent very diverse things: vehicles, units of equipment, projects, products, ideas, organizations, investments, pieces of land, people in different roles, \textit{etc}.
+
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/CollectionOfStuff.png}
+    \caption{Collection of "Agents"}
+    \label{fig:AnyLogic_AgentBasedModelling_CollectionOfAgents}
+\end{figure}
+
+Academics still debate which properties an object should have to be an “agent”: proactive and reactive qualities, a spatial awareness, an ability to learn, social ability, “intellect”, \textit{etc}. In applied agent-based modelling, however, you will find all kinds of agents: some communicate while others live in total isolation, some live in a space while others live without a space, and some learn and adapt while others never change their behaviour patterns.
+
+\begin{itemize}
+    \item \textbf{Agents are not cellular automata:} Agents do not have to live in discrete space (like the grid in The Game of Life, ("The Game of Life", n.d.)), and space is not part of many agent-based models. When you need to represent space, it is typically continuous such as a geographical map or a facility floor plan.
+    \item \textbf{Agents are not necessarily people: }Anything can be an agent: a vehicle, a piece of equipment, a project, an idea, an organization, or even an investment. Examples are shown in Figure~\ref{fig:AnyLogic_AgentBasedModelling_CollectionOfAgents}. A model of a steel converter plant where each machine is modelled as an agent and their interactions produce steel is an agent-based model.
+    \item \textbf{An object that seems to be passive can be an agent: }You could model a single pipe segment in a larger water supply network as an agent and then associate maintenance and replacement schedules, costs, and breakdown events with it. 
+    \item \textbf{An agent-based model can have many or few agents.} The model can also have one or many types of agents.
+    \item \textbf{There are agent-based models where agents do not interact.} Health economics, as an example, uses alcohol use, obesity, and chronic disease models where individual dynamics depend only on personal parameters and, sometimes, on the environment.
+\end{itemize}
+
+\begin{figure}[!h]
+    \centering
+    \begin{subfigure}{\linewidth}
+        \includegraphics[width=1\linewidth]{Figures/AnyLogic_Control1.png}
+    \end{subfigure}
+    \begin{subfigure}{\linewidth}
+        \includegraphics[width=1\linewidth]{Figures/AnyLogic_Control2.png}
+    \end{subfigure}
+    \caption{Control panel interactions}
+    \label{tab:AnyLogic_AgentBasedModelling_AnyLogicControlPanel}
+\end{figure}

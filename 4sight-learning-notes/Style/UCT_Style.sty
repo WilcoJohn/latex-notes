@@ -1,0 +1,257 @@
+% ISODATE format
+\usepackage[iso,english]{isodate}
+\usepackage{titlepic}
+% \titlepic{\includegraphics[width=\textwidth]{UCT_compile/UCT_emblem.png}}
+
+
+% Command for subject
+\newcommand*{\subject}[1]{\gdef\@subject{#1}}
+
+
+% Add list functionality and indentation
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=*}
+\setlist[enumerate]{leftmargin=*}
+\usepackage{listings}
+
+
+% For coloured text
+
+\usepackage[dvipsnames]{xcolor}
+\usepackage{xcolor}
+\definecolor{UCTBLUE}{RGB}{1, 0.502, 0}
+
+% for arrows above letters
+\usepackage{extarrows}
+
+% Add math symbols for items and so forth, able to do cool things in math environments, like cases
+\usepackage{amsmath}
+%  differential d
+\usepackage{courier}
+\newcommand\dd{\mathrm{d}}
+% Use SI unit package
+\usepackage{siunitx}
+
+
+
+% Keeps track of labeling and sections
+\usepackage{makeidx}
+\makeindex % required by makeidx
+
+
+
+
+
+% required to create boxes that overspand multiple rows and columsn in tables
+\usepackage{multicol}
+\usepackage{multirow}
+
+
+
+\usepackage{titlesec} %                                  to ad subsubsubsubsub sections
+\titleclass{\subsubsubsection}{straight}[\subsection]
+\newcounter{subsubsubsection}[subsubsection]
+\renewcommand\thesubsubsubsection{\thesubsubsection.\arabic{subsubsubsection}}
+\renewcommand\theparagraph{\thesubsubsubsection.\arabic{paragraph}} 
+\titleformat{\subsubsubsection}%
+  {\normalfont\normalsize\bfseries}{\thesubsubsubsection}{1em}{}
+\titlespacing*{\subsubsubsection}
+{0pt}{3.25ex plus 1ex minus .2ex}{1.5ex plus .2ex} %
+% \makeatletter
+\renewcommand\paragraph{\@startsection{paragraph}{5}{\z@}%
+  {3.25ex \@plus1ex \@minus.2ex}%
+  {-1em}%
+  {\normalfont\normalsize\bfseries}}
+\renewcommand\subparagraph{\@startsection{subparagraph}{6}{\parindent}%
+  {3.25ex \@plus1ex \@minus .2ex}%
+  {-1em}%
+  {\normalfont\normalsize\bfseries}}
+\def\toclevel@subsubsubsection{4}
+\def\toclevel@paragraph{5}
+\def\toclevel@paragraph{6}
+\def\l@subsubsubsection{\@dottedtocline{4}{7em}{4em}}
+\def\l@paragraph{\@dottedtocline{5}{10em}{5em}}
+\def\l@subparagraph{\@dottedtocline{6}{14em}{6em}}
+\setcounter{secnumdepth}{4}
+\setcounter{tocdepth}{4}
+
+
+
+
+
+% For tables which go to a next page
+\usepackage{longtable}
+% For nicer table rules
+\usepackage{booktabs}
+% Image control and insert
+\usepackage{graphicx}
+\usepackage{float}
+% Figures and subfigures
+\usepackage{subcaption}%
+
+% in order to link references, comment out if you want latex to compile faster
+\usepackage[plainpages=false, pdfpagelabels, 
+            colorlinks = False,
+            linkcolor = blue,
+            citecolor = blue,
+            % referencecolor = black,
+            urlcolor= blue ]{hyperref}
+
+
+\usepackage[T1]{fontenc} % for '_'
+
+% For rotated figures and tables and landscape style pages
+\usepackage{rotating}
+\usepackage{pdflscape}
+\usepackage{xspace}
+
+
+% No indentation after paragraphs
+\usepackage[parfill]{parskip}
+
+
+
+% Nomenclature
+\usepackage[intoc]{nomencl}
+% required by nomencl -- used to be \makeglossary
+\makenomenclature
+\makenomenclature
+\setlength{\abovetopsep}{1em}
+
+
+% Bibliiography /refereences
+\usepackage[style=authoryear, dashed=false, backend=biber, maxbibnames=99,
+			 citetracker=true, maxcitenames=2, natbib=true, uniquename=init, giveninits=true, terseinits=true]{biblatex}
+\setlength\bibitemsep{\baselineskip}
+% Adds paragraph spacing between references in the reference list
+\setlength{\bibhang}{0in}
+% % Removes the paragraph indent in bibliography entries
+\addbibresource{report.bib}
+% \makenomenclature
+\renewcommand{\refname}{\section{References}\label{sec:references}}
+\newcommand\vect[1]{\ensuremath{\boldsymbol{#1}}} %(upright and bold)
+
+
+% Display captions with the Figure text in boldface (bf), hanging indents and
+% one size smaller than the rest of the text
+\usepackage[labelfont=bf,font=small,format=hang]{caption}
+
+%To insert urls
+\usepackage{url}
+
+
+\usepackage{blindtext}
+\usepackage{ifthen}
+\usepackage{chngcntr} % Allows counters to reset with sectioning commands
+
+\newcounter{cntr_QA}
+\newcommand{\QA}[2]{\stepcounter{cntr_QA}\ifthenelse{\value{subsection}=0}{\textbf{\arabic{cntr_QA}. #1}\newline#2}{\textbf{\thesubsection.\arabic{cntr_QA}. #1}\newline#2}}
+\counterwithin{cntr_QA}{section}
+
+
+
+
+% to allow for relative references of files and images
+\usepackage{import}
+
+% to access additional colour names
+\usepackage[dvipsnames, svgnames]{xcolor}
+
+
+
+
+% \renewcommand{\maketitle}{
+%     \begingroup%
+%     % Avoid duplicate page names:%
+%     \renewcommand{\thepage}{Title 1}%
+%     \begin{titlepage}%
+%         \begin{center}%
+%         \vfill%
+        
+%         % \begin{centering}
+%         %     \includegraphics[width = 0.45\linewidth]{UCT_compile/UCT_square.png}   
+%         % \end{centering}
+       
+%         \vskip 1.5 em
+%         {\LARGE\textbf{\@title} \par}%
+%         \vskip 2.5em%
+%         %\textbf{\large Group 52}\\%
+%         \vskip 0.8em%
+%     %
+%         Sievers, WJ\\%
+%         \end{center}\par%
+%         \vfill%
+%         \flushright{\@subject \par \today \par}%
+%     \end{titlepage}%
+%     \endgroup%
+% }
+
+
+% \newcommand{\makecoverpage}{
+%     \begingroup
+%     % Avoid duplicate page names:
+%     \renewcommand{\thepage}{coverpage}
+%     \begin{titlepage}
+%         \newpage%
+%         \includegraphics[width = \linewidth]{UCT_compile/UCT_emblem.png}%
+%         \vskip 1.5 em
+%         \null\vfill%
+%         \begin{center}%
+%             \textbf{\LARGE \@title}% 
+%     %       \vfill
+%     %       \textbf{\large Group XXX}\\
+%             \vskip 2.8 em
+%             \large Wilco John Sievers \\
+%                 SVRWIL001 \\
+%             \vskip 5.5em
+%             \large \textcolor{blue}{Supervisors} \\
+%             \vskip 1.5em
+%                 Dr Maxamiliam Richter \\
+%             \vskip 1.5em
+%                 Prof Aubrey Mainza \\
+%             \vskip 1.5em
+%                 Dr Sherry Bremner \\
+    
+%             \vskip 4.25em
+%             \textcolor{blue}{Department of Chemical Engineering \\
+%             University of Cape Town\\
+%             South Africa}
+%         \end{center}
+%     \vfill
+%   \end{titlepage}
+%   \endgroup
+% }
+
+% \newcommand{\thetitle}{\@title}
+
+\usepackage[utf8]{inputenc}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+
+
+\newcommand{\makeappendix}{
+    \newpage
+    \section*{Appendices}
+    \addcontentsline{toc}{section}{Appendices}%
+    \setcounter{page}{1}
+    \appendix
+    \renewcommand{\thepage}{\thesection.\arabic{page}}
+}
+
+
+\newcommand{\UtilLib}{\href{https://content.helpme-codesys.com/en/libs/Util/Current/index.html}{\textit{Util.lib}}}
+\newcommand{\OSCAT}{\href{https://store.codesys.com/en/oscat-basic.html}{OSCAT}}
+
+\usepackage{etoolbox} % For patching paragraph behavior
+\newsavebox{\nosplitbox}
+
+\newenvironment{nosplitpar}
+  {\par\leavevmode\noindent%
+   \begin{lrbox}{\nosplitbox}%
+   \begin{minipage}{\linewidth}}
+  {\end{minipage}\end{lrbox}%
+   \par\leavevmode\vbox{\usebox{\nosplitbox}}\par}
+
+
+\usepackage{needspace}
+\newsavebox{\smartbox}

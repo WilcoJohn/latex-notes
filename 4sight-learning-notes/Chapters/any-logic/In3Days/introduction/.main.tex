@@ -1,0 +1,31 @@
+There are "static" models, that define variables and parameters, as well as there relations to one antoher, in defined equations. These static models defined inputs and outputs that are connected with equations. An example of this is Excel. In "dynamic" models rules are defined (for the system) that tells it "how" to move forward. A "dynamic" simulation can be defined by multiple separate systems. An example is Simio. 
+
+There are levels of abstraction/detail that are determined by the processes you are working with.
+
+You need to:
+\begin{itemize}
+    \item Choose the right level of detail/ abstraction.
+    \item Adjust the level of abstraction as the project requirements, scope or limitations changes.
+\end{itemize}
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.75\linewidth]{Figures/levels_of_abstraction.png}
+    \caption{Levels of abstraction}
+    \label{fig:AnyLogic_Intro_LevelsOfAbstractions}
+\end{figure}
+
+There are different methods of simulation. In simulation modelling, a \textit{method} is a framework we use to map a system to its model. You select your method after evaluating the system that will be attempted to be modelled. There is 
+
+\begin{itemize}
+    \item \textit{System Dynamics}: Assumes very high abstraction, and it is typically used for strategic modelling.
+    \item \textit{Discrete Event Modelling}: Supports medium and medium-low abstraction
+    \item \textit{Agent-Based Modelling}: In the middle are agent-based models, which can vary from very detailed models where agents represent physical objects to the highly abstract models where agents represent competing companies or governments
+\end{itemize}
+You may also find that the best way to model the different parts of a system is to use different methods, and in these situations a multi-method model will best meet your needs \citep{borshchev2013big}. Each method serves a specific range of abstraction levels.
+
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.75\linewidth]{Figures/MethodsOfSimulation.png}
+    \caption{Methods of simulation}
+    \label{fig:AnyLogic_Intro_MethodsOfSimulation}
+\end{figure}

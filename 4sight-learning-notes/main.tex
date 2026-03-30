@@ -1,0 +1,28 @@
+\documentclass[draft]{article}
+% \documentclass{article}
+
+\usepackage[utf8]{inputenc}
+
+\title{Notes to go here}
+\author{WJ Sievers}
+\date{\today}
+
+\usepackage{Style/UCT_Style}
+
+
+\begin{document}
+\maketitle
+\tableofcontents
+\newpage
+\listoffigures%
+\addcontentsline{toc}{section}{List of Figures}%
+\newpage%
+\listoftables%
+\addcontentsline{toc}{section}{List of Tables}%
+\newpage%   
+
+\import{Chapters/}{.main}
+
+\newpage%   
+\printbibliography
+\end{document}
