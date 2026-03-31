@@ -1,7 +1,7 @@
-PWD c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes
+PWD c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes
 INPUT C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\main.tex
-OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.log
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\main.tex
+OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.log
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\base\size10.clo
@@ -9,8 +9,8 @@ INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\base\size10
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\base\size10.clo
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\base\inputenc.sty
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\base\inputenc.sty
-INPUT .\Style\UCT_Style.sty
-INPUT Style\UCT_Style.sty
+INPUT .\wjs_report.sty
+INPUT wjs_report.sty
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\isodate\isodate.sty
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\isodate\isodate.sty
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\base\ifthen.sty
@@ -84,7 +84,7 @@ INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\tools\array
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\tools\array.sty
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\base\makeidx.sty
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\base\makeidx.sty
-OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.idx
+OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.idx
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\tools\multicol.sty
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\tools\multicol.sty
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\multirow\multirow.sty
@@ -186,7 +186,7 @@ INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\koma-script
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\koma-script\scrlfile-hook.sty
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\koma-script\scrlogo.sty
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\koma-script\scrlogo.sty
-OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.nlo
+OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.nlo
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\biblatex\biblatex.sty
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\biblatex\biblatex.sty
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\logreq\logreq.sty
@@ -246,10 +246,10 @@ INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\lastpage\la
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\needspace\needspace.sty
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\needspace\needspace.sty
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\graphics\color.sty
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.aux
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.aux
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.aux
-OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.aux
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.aux
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.aux
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.aux
+OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.aux
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
@@ -261,15 +261,23 @@ INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\00miktex\ep
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\translations\dicts\translations-basic-dictionary-english.trsl
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\translations\dicts\translations-basic-dictionary-english.trsl
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\translations\dicts\translations-basic-dictionary-english.trsl
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.out
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.out
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.out
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.out
+OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.pdf
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.out
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.out
+OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.out
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\biblatex\lbx\english.lbx
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\biblatex\lbx\english.lbx
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\biblatex\lbx\english.lbx
-OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.bcf
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.bbl
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.bbl
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.bbl
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.bbl
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.bbl
+OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.bcf
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.bbl
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.bbl
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.bbl
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.bbl
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.bbl
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecrm1728.tfm
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecrm1200.tfm
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr12.tfm
@@ -286,24 +294,23 @@ INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsf
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex7.tfm
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecrm1440.tfm
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecbx1440.tfm
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.toc
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.toc
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.toc
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.toc
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.toc
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.toc
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecbx1000.tfm
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex7.tfm
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex7.tfm
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecti1000.tfm
-OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.pdf
 INPUT C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts\map\pdftex\pdftex.map
-OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.toc
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.lof
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.lof
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.lof
-OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.lof
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.lot
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.lot
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.lot
-OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.lot
+OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.toc
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.lof
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.lof
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.lof
+OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.lof
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.lot
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.lot
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.lot
+OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.lot
 INPUT .\Chapters\.main.tex
 INPUT Chapters\.main.tex
 INPUT .\Chapters\.main.tex
@@ -329,16 +336,8 @@ INPUT .\Chapters\LinkedIn-Learning\six-sigma\Yellow-belt\Figures\CTQ-Tree.png
 INPUT .\Chapters\LinkedIn-Learning\six-sigma\Yellow-belt\Figures\CTQ-Tree.png
 INPUT .\Chapters\LinkedIn-Learning\six-sigma\Yellow-belt\Figures\CTQ-Tree.png
 INPUT .\Chapters\LinkedIn-Learning\six-sigma\Yellow-belt\Figures\CTQ-Tree.png
-INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\psnfss\t1pcr.fd
-INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\psnfss\t1pcr.fd
-INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\psnfss\t1pcr.fd
-INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\psnfss\t1pcr.fd
-INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\courier\pcrr8t.tfm
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecrm0900.tfm
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecbx0900.tfm
-INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\courier\pcrr8t.vf
-INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\courier\pcrr8r.tfm
-INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\enc\dvips\base\8r.enc
 INPUT .\Chapters\LinkedIn-Learning\six-sigma\Yellow-belt\Figures\value-stream-management.png
 INPUT Chapters\LinkedIn-Learning\six-sigma\Yellow-belt\Figures\value-stream-management.png
 INPUT .\Chapters\LinkedIn-Learning\six-sigma\Yellow-belt\Figures\value-stream-management.png
@@ -431,10 +430,20 @@ INPUT .\Chapters\Microsoft\KQL\.main.tex
 INPUT Chapters\Microsoft\KQL\.main.tex
 INPUT .\Chapters\Microsoft\KQL\.main.tex
 INPUT Chapters\Microsoft\KQL\.main.tex
+INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\psnfss\t1pcr.fd
+INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\psnfss\t1pcr.fd
+INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\psnfss\t1pcr.fd
+INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex\latex\psnfss\t1pcr.fd
+INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\courier\pcrr8t.tfm
+INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\courier\pcrr8t.vf
+INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\courier\pcrr8r.tfm
+INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\enc\dvips\base\8r.enc
 INPUT C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\eccc1000.tfm
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.aux
-INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.run.xml
-OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.run.xml
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.aux
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.out
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.out
+INPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.run.xml
+OUTPUT c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.run.xml
 INPUT C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\eccc1000.pk
 INPUT C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\eccc1000.pk
 INPUT C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecti0900.pk

@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.30)  30 MAR 2026 10:08
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.30)  30 MAR 2026 10:48
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**"c:/Users/Wilco.Sievers/OneDrive - 4Sight Holdings Ltd/Documents/GitHub/Latex/4sight-learning-notes/main.tex"
-(c:/Users/Wilco.Sievers/OneDrive - 4Sight Holdings Ltd/Documents/GitHub/Latex/4sight-learning-notes/main.tex
+**"c:/Users/Wilco.Sievers/OneDrive - 4Sight Holdings Ltd/Documents/GitHub/latex-notes/4sight-learning-notes/main.tex"
+(c:/Users/Wilco.Sievers/OneDrive - 4Sight Holdings Ltd/Documents/GitHub/latex-notes/4sight-learning-notes/main.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
 (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
@@ -27,7 +27,7 @@ File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 Package: inputenc 2024/02/08 v1.3d Input encoding file
 \inpenc@prehook=\toks17
 \inpenc@posthook=\toks18
-) (Style/UCT_Style.sty (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/isodate\isodate.sty
+) (wjs_report.sty (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/isodate\isodate.sty
 Package: isodate 2010/01/03 v2.30 Print dates with different formats (HH)
  (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
 Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
@@ -458,7 +458,6 @@ File: puenc.def 2026-01-29 v7.01p Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
 ... no UTF-8 mapping file for font encoding PU
 )
-Package hyperref Info: Option `draft' set `true' on input line 4072.
 Package hyperref Info: Option `plainpages' set `false' on input line 4072.
 Package hyperref Info: Option `pdfpagelabels' set `true' on input line 4072.
 Package hyperref Info: Option `colorlinks' set `false' on input line 4072.
@@ -862,7 +861,7 @@ Package: needspace 2025/03/13 v1.3e reserve vertical space
 Package translations Info: No language package found. I am going to use `english' as default language. on input line 13.
 \@quotelevel=\count517
 \@quotereset=\count518
- (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.aux)
+ (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.aux)
 \openout1 = `main.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 13.
@@ -914,14 +913,14 @@ Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: rotating package is loaded.
 Package caption Info: End \AtBeginDocument code.
-
-
-Package hyperref Warning: Draft mode on.
-
 Package hyperref Info: Link coloring OFF on input line 13.
+ (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.out) (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.out)
+\@outlinefile=\write6
+\openout6 = `main.out'.
+
 Package biblatex Info: Trying to load language 'english'...
 Package biblatex Info: ... file 'english.lbx' found.
-(C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/lbx\english.lbx
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/lbx\english.lbx
 File: english.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
 )
 Package biblatex Info: Input encoding 'utf8' detected.
@@ -931,403 +930,446 @@ Package biblatex Info: Automatic encoding selection.
 
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'main.bbl' found.
- (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.bbl)
+ (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.bbl)
 Package biblatex Info: Reference section=0 on input line 13.
 Package biblatex Info: Reference segment=0 on input line 13.
- (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.toc [1
+ (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.toc [1
 
 {C:/Users/Wilco.Sievers/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}])
-\tf@toc=\write6
-\openout6 = `main.toc'.
+\tf@toc=\write7
+\openout7 = `main.toc'.
 
- [2] (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.lof)
-\tf@lof=\write7
-\openout7 = `main.lof'.
+ [2] (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.lof)
+\tf@lof=\write8
+\openout8 = `main.lof'.
 
- [3] (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.lot)
-\tf@lot=\write8
-\openout8 = `main.lot'.
+ [3] (c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.lot)
+\tf@lot=\write9
+\openout9 = `main.lot'.
 
  [4] (Chapters/.main.tex (Chapters/LinkedIn-Learning/.main.tex (Chapters/LinkedIn-Learning/six-sigma/.main.tex (Chapters/LinkedIn-Learning/six-sigma/Yellow-belt/.main.tex [5] [6] [7]
 Overfull \hbox (3.35745pt too wide) in paragraph at lines 168--169
-\T1/cmr/m/n/10 no busi-ness. There is fierce com-pe-ti-tion and cus-tomers can eas-ily fall away. |
+\T1/cmr/m/n/10 no busi-ness. There is fierce com-pe-ti-tion and cus-tomers can eas-ily fall away. 
  []
 
 [8]
-<Chapters/LinkedIn-Learning/six-sigma/Yellow-belt/Figures/CTQ-Tree.png, id=36, 728.7225pt x 359.54324pt>
-LaTeX Font Info:    Trying to load font information for T1+pcr on input line 196.
- (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd
-File: t1pcr.fd 2001/06/04 font definitions for T1/pcr.
-) [9{C:/Users/Wilco.Sievers/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
-<Chapters/LinkedIn-Learning/six-sigma/Yellow-belt/Figures/value-stream-management.png, id=44, 847.36575pt x 392.667pt>
+<Chapters/LinkedIn-Learning/six-sigma/Yellow-belt/Figures/CTQ-Tree.png, id=342, 728.7225pt x 359.54324pt>
+File: Chapters/LinkedIn-Learning/six-sigma/Yellow-belt/Figures/CTQ-Tree.png Graphic file (type png)
+<use Chapters/LinkedIn-Learning/six-sigma/Yellow-belt/Figures/CTQ-Tree.png>
+Package pdftex.def Info: Chapters/LinkedIn-Learning/six-sigma/Yellow-belt/Figures/CTQ-Tree.png  used on input line 196.
+(pdftex.def)             Requested size: 345.0pt x 170.21425pt.
+ [9 <./Chapters/LinkedIn-Learning/six-sigma/Yellow-belt/Figures/CTQ-Tree.png>]
+<Chapters/LinkedIn-Learning/six-sigma/Yellow-belt/Figures/value-stream-management.png, id=355, 847.36575pt x 392.667pt>
+File: Chapters/LinkedIn-Learning/six-sigma/Yellow-belt/Figures/value-stream-management.png Graphic file (type png)
+<use Chapters/LinkedIn-Learning/six-sigma/Yellow-belt/Figures/value-stream-management.png>
+Package pdftex.def Info: Chapters/LinkedIn-Learning/six-sigma/Yellow-belt/Figures/value-stream-management.png  used on input line 241.
+(pdftex.def)             Requested size: 345.0pt x 159.87408pt.
 
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
-[10] [11] [12] [13]) [14] (Chapters/LinkedIn-Learning/six-sigma/Green-belt/.main.tex))) (Chapters/any-logic/.main.tex (Chapters/any-logic/In3Days/introduction/.main.tex
-<Chapters/any-logic/In3Days/introduction/Figures/levels_of_abstraction.png, id=61, 504.6855pt x 334.851pt>
- [15]
-<Chapters/any-logic/In3Days/introduction/Figures/MethodsOfSimulation.png, id=65, 537.207pt x 331.2375pt>
+[10] [11 <./Chapters/LinkedIn-Learning/six-sigma/Yellow-belt/Figures/value-stream-management.png>] [12] [13]) [14] (Chapters/LinkedIn-Learning/six-sigma/Green-belt/.main.tex))) (Chapters/any-logic/.main.tex (Chapters/any-logic/In3Days/introduction/.main.tex
+<Chapters/any-logic/In3Days/introduction/Figures/levels_of_abstraction.png, id=432, 504.6855pt x 334.851pt>
+File: Chapters/any-logic/In3Days/introduction/Figures/levels_of_abstraction.png Graphic file (type png)
+<use Chapters/any-logic/In3Days/introduction/Figures/levels_of_abstraction.png>
+Package pdftex.def Info: Chapters/any-logic/In3Days/introduction/Figures/levels_of_abstraction.png  used on input line 12.
+(pdftex.def)             Requested size: 258.75pt x 171.68121pt.
+ [15 <./Chapters/any-logic/In3Days/introduction/Figures/levels_of_abstraction.png>]
+<Chapters/any-logic/In3Days/introduction/Figures/MethodsOfSimulation.png, id=439, 537.207pt x 331.2375pt>
+File: Chapters/any-logic/In3Days/introduction/Figures/MethodsOfSimulation.png Graphic file (type png)
+<use Chapters/any-logic/In3Days/introduction/Figures/MethodsOfSimulation.png>
+Package pdftex.def Info: Chapters/any-logic/In3Days/introduction/Figures/MethodsOfSimulation.png  used on input line 28.
+(pdftex.def)             Requested size: 258.75pt x 159.54816pt.
 ) (Chapters/any-logic/In3Days/agent-based-modelling/.main.tex
-<Chapters/any-logic/In3Days/agent-based-modelling/Figures/CollectionOfStuff.png, id=66, 690.78075pt x 324.0105pt>
+<Chapters/any-logic/In3Days/agent-based-modelling/Figures/CollectionOfStuff.png, id=440, 690.78075pt x 324.0105pt>
+File: Chapters/any-logic/In3Days/agent-based-modelling/Figures/CollectionOfStuff.png Graphic file (type png)
+<use Chapters/any-logic/In3Days/agent-based-modelling/Figures/CollectionOfStuff.png>
+Package pdftex.def Info: Chapters/any-logic/In3Days/agent-based-modelling/Figures/CollectionOfStuff.png  used on input line 9.
+(pdftex.def)             Requested size: 345.0pt x 161.82686pt.
 
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
-[16]
-<Chapters/any-logic/In3Days/agent-based-modelling/Figures/AnyLogic_Control1.png, id=70, 534.19576pt x 434.8245pt>
-<Chapters/any-logic/In3Days/agent-based-modelling/Figures/AnyLogic_Control2.png, id=71, 521.5485pt x 341.47575pt>
+[16 <./Chapters/any-logic/In3Days/introduction/Figures/MethodsOfSimulation.png>]
+<Chapters/any-logic/In3Days/agent-based-modelling/Figures/AnyLogic_Control1.png, id=448, 534.19576pt x 434.8245pt>
+File: Chapters/any-logic/In3Days/agent-based-modelling/Figures/AnyLogic_Control1.png Graphic file (type png)
+<use Chapters/any-logic/In3Days/agent-based-modelling/Figures/AnyLogic_Control1.png>
+Package pdftex.def Info: Chapters/any-logic/In3Days/agent-based-modelling/Figures/AnyLogic_Control1.png  used on input line 27.
+(pdftex.def)             Requested size: 345.0pt x 280.82123pt.
+<Chapters/any-logic/In3Days/agent-based-modelling/Figures/AnyLogic_Control2.png, id=449, 521.5485pt x 341.47575pt>
+File: Chapters/any-logic/In3Days/agent-based-modelling/Figures/AnyLogic_Control2.png Graphic file (type png)
+<use Chapters/any-logic/In3Days/agent-based-modelling/Figures/AnyLogic_Control2.png>
+Package pdftex.def Info: Chapters/any-logic/In3Days/agent-based-modelling/Figures/AnyLogic_Control2.png  used on input line 30.
+(pdftex.def)             Requested size: 345.0pt x 225.88531pt.
 
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
-) (Chapters/any-logic/In3Days/system-dynamics-modelling/.main.tex [17]
+) (Chapters/any-logic/In3Days/system-dynamics-modelling/.main.tex [17 <./Chapters/any-logic/In3Days/agent-based-modelling/Figures/CollectionOfStuff.png>]
 
 LaTeX Warning: Text page 18 contains only floats.
 
 
 Overfull \vbox (4.70654pt too high) has occurred while \output is active []
 
- [18]) (Chapters/any-logic/In3Days/discrete-event-modelling/.main.tex)) (Chapters/Microsoft/.main.tex (Chapters/Microsoft/power-automate/.main.tex
-<Chapters/Microsoft/power-automate/Figures/power-mining.png, id=78, 691.58376pt x 761.84625pt>
+ [18 <./Chapters/any-logic/In3Days/agent-based-modelling/Figures/AnyLogic_Control1.png> <./Chapters/any-logic/In3Days/agent-based-modelling/Figures/AnyLogic_Control2.png>]) (Chapters/any-logic/In3Days/discrete-event-modelling/.main.tex)) (Chapters/Microsoft/.main.tex (Chapters/Microsoft/power-automate/.main.tex
+<Chapters/Microsoft/power-automate/Figures/power-mining.png, id=462, 691.58376pt x 761.84625pt>
+File: Chapters/Microsoft/power-automate/Figures/power-mining.png Graphic file (type png)
+<use Chapters/Microsoft/power-automate/Figures/power-mining.png>
+Package pdftex.def Info: Chapters/Microsoft/power-automate/Figures/power-mining.png  used on input line 5.
+(pdftex.def)             Requested size: 258.75pt x 285.04065pt.
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-<Chapters/Microsoft/power-automate/Figures/power-mining-vs-task-mining.png, id=79, 1193.45876pt x 1314.9125pt>
+<Chapters/Microsoft/power-automate/Figures/power-mining-vs-task-mining.png, id=463, 1193.45876pt x 1314.9125pt>
+File: Chapters/Microsoft/power-automate/Figures/power-mining-vs-task-mining.png Graphic file (type png)
+<use Chapters/Microsoft/power-automate/Figures/power-mining-vs-task-mining.png>
+Package pdftex.def Info: Chapters/Microsoft/power-automate/Figures/power-mining-vs-task-mining.png  used on input line 17.
+(pdftex.def)             Requested size: 258.75pt x 285.06822pt.
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
 [19]
-<Chapters//Microsoft//power-automate//Figures/DMAIC.png, id=84, 410.13225pt x 391.4625pt>
- [20]) (Chapters/Microsoft/KQL/.main.tex
+<Chapters//Microsoft//power-automate//Figures/DMAIC.png, id=470, 410.13225pt x 391.4625pt>
+File: Chapters//Microsoft//power-automate//Figures/DMAIC.png Graphic file (type png)
+<use Chapters//Microsoft//power-automate//Figures/DMAIC.png>
+Package pdftex.def Info: Chapters//Microsoft//power-automate//Figures/DMAIC.png  used on input line 33.
+(pdftex.def)             Requested size: 258.75pt x 246.97508pt.
+ [20 <./Chapters/Microsoft/power-automate/Figures/power-mining.png (PNG copy)>]) (Chapters/Microsoft/KQL/.main.tex
 Overfull \hbox (143.63068pt too wide) in paragraph at lines 1--2
-\T1/cmr/m/n/10 sExample queries for learn-ing the Kusto Query lan-guage in [Azure Data Explorer](https://docs.microsoft.com/en-|
+\T1/cmr/m/n/10 sExample queries for learn-ing the Kusto Query lan-guage in [Azure Data Explorer](https://docs.microsoft.com/en-
  []
 
-[21] [22] [23]
+[21 <./Chapters/Microsoft/power-automate/Figures/power-mining-vs-task-mining.png (PNG copy)>] [22 <./Chapters//Microsoft//power-automate//Figures/DMAIC.png>]
+LaTeX Font Info:    Trying to load font information for T1+pcr on input line 19.
+ (C:\Users\Wilco.Sievers\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd
+File: t1pcr.fd 2001/06/04 font definitions for T1/pcr.
+) [23{C:/Users/Wilco.Sievers/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
 Overfull \hbox (69.0pt too wide) in paragraph at lines 78--78
-[]\T1/pcr/m/n/10 | where timestamp between (datetime(2019-01-01T00:01:24.615Z)..now())[] |
+[]\T1/pcr/m/n/10 | where timestamp between (datetime(2019-01-01T00:01:24.615Z)..now())[] 
  []
 
 
 Overfull \hbox (87.0pt too wide) in paragraph at lines 93--93
-[]\T1/pcr/m/n/10 | where TimeGenerated >= ago(1h) and CounterName == "Bytes Received/sec"[] |
+[]\T1/pcr/m/n/10 | where TimeGenerated >= ago(1h) and CounterName == "Bytes Received/sec"[] 
  []
 
 
 Overfull \hbox (93.0pt too wide) in paragraph at lines 100--100
-[]\T1/pcr/m/n/10 | where TimeGenerated >= ago(1h) and (CounterName == "Bytes Received/sec"[] |
+[]\T1/pcr/m/n/10 | where TimeGenerated >= ago(1h) and (CounterName == "Bytes Received/sec"[] 
  []
 
 [24] [25] [26]
 Overfull \hbox (33.0pt too wide) in paragraph at lines 256--256
-[]\T1/pcr/m/n/10 | extend ObjectCounter = strcat(ObjectName, " - ", CounterName)[] |
+[]\T1/pcr/m/n/10 | extend ObjectCounter = strcat(ObjectName, " - ", CounterName)[] 
  []
 
 [27] [28]
 Overfull \hbox (69.0pt too wide) in paragraph at lines 367--367
-[]\T1/pcr/m/n/10 | where CounterName == "Free Megabytes"     // Get the free Megabytes[] |
+[]\T1/pcr/m/n/10 | where CounterName == "Free Megabytes"     // Get the free Megabytes[] 
  []
 
 
 Overfull \hbox (81.0pt too wide) in paragraph at lines 367--367
-[]        \T1/pcr/m/n/10 and TimeGenerated >= ago(1h)        // ... within the last hour[] |
+[]        \T1/pcr/m/n/10 and TimeGenerated >= ago(1h)        // ... within the last hour[] 
  []
 
 
 Overfull \hbox (135.0pt too wide) in paragraph at lines 367--367
-[]\T1/pcr/m/n/10 | project Computer                          // For each return the Computer Name[] |
+[]\T1/pcr/m/n/10 | project Computer                          // For each return the Computer Name[] 
  []
 
 
 Overfull \hbox (159.0pt too wide) in paragraph at lines 367--367
-[]        \T1/pcr/m/n/10 , TimeGenerated                     // ...and when the counter was generated[] |
+[]        \T1/pcr/m/n/10 , TimeGenerated                     // ...and when the counter was generated[] 
  []
 
 
 Overfull \hbox (75.0pt too wide) in paragraph at lines 367--367
-[]        \T1/pcr/m/n/10 , CounterName                       // ...and the Counter Name[] |
+[]        \T1/pcr/m/n/10 , CounterName                       // ...and the Counter Name[] 
  []
 
 
 Overfull \hbox (123.0pt too wide) in paragraph at lines 367--367
-[]        \T1/pcr/m/n/10 , FreeMegaBytes=CounterValue        // ...and rename the counter value[] |
+[]        \T1/pcr/m/n/10 , FreeMegaBytes=CounterValue        // ...and rename the counter value[] 
  []
 
 
 Overfull \hbox (141.0pt too wide) in paragraph at lines 367--367
-[]\T1/pcr/m/n/10 | distinct Computer                         // Now weed out the duplicate rows as[] |
+[]\T1/pcr/m/n/10 | distinct Computer                         // Now weed out the duplicate rows as[] 
  []
 
 
 Overfull \hbox (99.0pt too wide) in paragraph at lines 367--367
-[]        \T1/pcr/m/n/10 , CounterName                       // ...the perf table will have[] |
+[]        \T1/pcr/m/n/10 , CounterName                       // ...the perf table will have[] 
  []
 
 
 Overfull \hbox (141.0pt too wide) in paragraph at lines 367--367
-[]        \T1/pcr/m/n/10 , FreeMegaBytes                     // ...multiple entries during the day[] |
+[]        \T1/pcr/m/n/10 , FreeMegaBytes                     // ...multiple entries during the day[] 
  []
 
 
 Overfull \hbox (105.0pt too wide) in paragraph at lines 367--367
-[]\T1/pcr/m/n/10 | top 25 by FreeMegaBytes asc               // Filter to most critical ones[] |
+[]\T1/pcr/m/n/10 | top 25 by FreeMegaBytes asc               // Filter to most critical ones[] 
  []
 
 
 Overfull \hbox (99.0pt too wide) in paragraph at lines 397--397
-[]\T1/pcr/m/n/10 print ago(-1d) // print time tomorrow, -365d gives us a year in the future[] |
+[]\T1/pcr/m/n/10 print ago(-1d) // print time tomorrow, -365d gives us a year in the future[] 
  []
 
 [29]
 Overfull \hbox (69.0pt too wide) in paragraph at lines 461--461
-[]\T1/pcr/m/n/10 | where CounterName == "Avg. Disk sec/Read" and InstanceName =~ "SDA"[] |
+[]\T1/pcr/m/n/10 | where CounterName == "Avg. Disk sec/Read" and InstanceName =~ "SDA"[] 
  []
 
 [30]
 Overfull \hbox (153.0pt too wide) in paragraph at lines 469--469
-[]\T1/pcr/m/n/10 | where CounterName == "Avg. Disk sec/Read" and Computer hassuffix "cluster-master"[] |
+[]\T1/pcr/m/n/10 | where CounterName == "Avg. Disk sec/Read" and Computer hassuffix "cluster-master"[] 
  []
 
 
 Overfull \hbox (75.0pt too wide) in paragraph at lines 495--495
-[]\T1/pcr/m/n/10 | where CounterName == "Avg. Disk sec/Read" and InstanceName has "SDA"[] |
+[]\T1/pcr/m/n/10 | where CounterName == "Avg. Disk sec/Read" and InstanceName has "SDA"[] 
  []
 
 
 Overfull \hbox (120.4419pt too wide) in paragraph at lines 505--506
-[]\T1/cmr/m/n/10 See the [String Op-er-a-tors documentation](https://docs.microsoft.com/en-us/azure/kusto/query/datatypes-|
+[]\T1/cmr/m/n/10 See the [String Op-er-a-tors documentation](https://docs.microsoft.com/en-us/azure/kusto/query/datatypes-
  []
 
 [31]
 Overfull \hbox (9.0pt too wide) in paragraph at lines 547--547
-[]\T1/pcr/m/n/10 | parse RenderedDescription with "Event code: " myEventCode[] |
+[]\T1/pcr/m/n/10 | parse RenderedDescription with "Event code: " myEventCode[] 
  []
 
 
 Overfull \hbox (45.0pt too wide) in paragraph at lines 547--547
-[]                                \T1/pcr/m/n/10 " Event message: " myEventMessage[] |
+[]                                \T1/pcr/m/n/10 " Event message: " myEventMessage[] 
  []
 
 
 Overfull \hbox (9.0pt too wide) in paragraph at lines 547--547
-[]                                \T1/pcr/m/n/10 " Event time: " myEventTime[] |
+[]                                \T1/pcr/m/n/10 " Event time: " myEventTime[] 
  []
 
 
 Overfull \hbox (63.0pt too wide) in paragraph at lines 547--547
-[]                                \T1/pcr/m/n/10 " Event time (UTC): " myEventTimeUTC[] |
+[]                                \T1/pcr/m/n/10 " Event time (UTC): " myEventTimeUTC[] 
  []
 
 
 Overfull \hbox (57.0pt too wide) in paragraph at lines 547--547
-[]                                \T1/pcr/m/n/10 " Event sequence: " myEventSequence[] |
+[]                                \T1/pcr/m/n/10 " Event sequence: " myEventSequence[] 
  []
 
 
 Overfull \hbox (219.0pt too wide) in paragraph at lines 547--547
-[]\T1/pcr/m/n/10 | project myEventCode, myEventMessage, myEventTime, myEventTimeUTC, myEventID, myEventSequence[] |
+[]\T1/pcr/m/n/10 | project myEventCode, myEventMessage, myEventTime, myEventTimeUTC, myEventID, myEventSequence[] 
  []
 
 [32]
 Overfull \hbox (81.0pt too wide) in paragraph at lines 566--566
-[]        \T1/pcr/m/n/10 , TimeSinceStartofYear=( TimeGenerated - datetime(2018-01-01) )[] |
+[]        \T1/pcr/m/n/10 , TimeSinceStartofYear=( TimeGenerated - datetime(2018-01-01) )[] 
  []
 
 
 Overfull \hbox (81.0pt too wide) in paragraph at lines 585--585
-[]        \T1/pcr/m/n/10 , TimeSinceStartOfYear=( TimeGenerated - datetime(2018-01-01) )[] |
+[]        \T1/pcr/m/n/10 , TimeSinceStartOfYear=( TimeGenerated - datetime(2018-01-01) )[] 
  []
 
 
 Overfull \hbox (45.0pt too wide) in paragraph at lines 585--585
-[]\T1/pcr/m/n/10 | extend TimeSinceStartOfYearInHours=( TimeSinceStartOfYear / 1h)[] |
+[]\T1/pcr/m/n/10 | extend TimeSinceStartOfYearInHours=( TimeSinceStartOfYear / 1h)[] 
  []
 
 [33]
 Overfull \hbox (6.00494pt too wide) in paragraph at lines 641--642
-\T1/cmr/m/n/10 Allows us to spec-ify a range of val-ues, be it nu-meric or date-time, to re-trieve. |
+\T1/cmr/m/n/10 Allows us to spec-ify a range of val-ues, be it nu-meric or date-time, to re-trieve. 
  []
 
 
 Overfull \hbox (123.0pt too wide) in paragraph at lines 655--655
-[]\T1/pcr/m/n/10 | where TimeGenerated between( datetime(2019-04-01) .. datetime(2019-04-03)  )[] |
+[]\T1/pcr/m/n/10 | where TimeGenerated between( datetime(2019-04-01) .. datetime(2019-04-03)  )[] 
  []
 
 [34]
 Overfull \hbox (255.0pt too wide) in paragraph at lines 663--663
-[]\T1/pcr/m/n/10 | where TimeGenerated between( startofday(datetime(2019-04-01)) .. endofday(datetime(2019-04-03))  )[] |
+[]\T1/pcr/m/n/10 | where TimeGenerated between( startofday(datetime(2019-04-01)) .. endofday(datetime(2019-04-03))  )[] 
  []
 
 [35]
 Overfull \hbox (21.0pt too wide) in paragraph at lines 729--729
-[]        \T1/pcr/m/n/10 , AlertStartTime = Extprops["Alert Start Time (UTC)"][] |
+[]        \T1/pcr/m/n/10 , AlertStartTime = Extprops["Alert Start Time (UTC)"][] 
  []
 
 
 Overfull \hbox (9.0pt too wide) in paragraph at lines 729--729
-[]        \T1/pcr/m/n/10 , NonExistentUsers = Extprops["Non-Existent Users"][] |
+[]        \T1/pcr/m/n/10 , NonExistentUsers = Extprops["Non-Existent Users"][] 
  []
 
 
 Overfull \hbox (3.0pt too wide) in paragraph at lines 729--729
-[]        \T1/pcr/m/n/10 , SuccessfulLogins = Extprops["Successful Logins"][] |
+[]        \T1/pcr/m/n/10 , SuccessfulLogins = Extprops["Successful Logins"][] 
  []
 
 
 Overfull \hbox (57.0pt too wide) in paragraph at lines 729--729
-[]        \T1/pcr/m/n/10 , SuccessfulUserLogons = Extprops["Successful User Logons"][] |
+[]        \T1/pcr/m/n/10 , SuccessfulUserLogons = Extprops["Successful User Logons"][] 
  []
 
 
 Overfull \hbox (3.0pt too wide) in paragraph at lines 729--729
-[]        \T1/pcr/m/n/10 , FailedUserLogons= Extprops["Failed User Logons"][] |
+[]        \T1/pcr/m/n/10 , FailedUserLogons= Extprops["Failed User Logons"][] 
  []
 
 
 Overfull \hbox (21.0pt too wide) in paragraph at lines 729--729
-[]        \T1/pcr/m/n/10 , OccuringDataCenter = Extprops["OccuringDatacenter"][] |
+[]        \T1/pcr/m/n/10 , OccuringDataCenter = Extprops["OccuringDatacenter"][] 
  []
 
 
 Overfull \hbox (21.0pt too wide) in paragraph at lines 754--754
-[]        \T1/pcr/m/n/10 , AlertStartTime = Extprops["Alert Start Time (UTC)"][] |
+[]        \T1/pcr/m/n/10 , AlertStartTime = Extprops["Alert Start Time (UTC)"][] 
  []
 
 
 Overfull \hbox (9.0pt too wide) in paragraph at lines 754--754
-[]        \T1/pcr/m/n/10 , NonExistentUsers = Extprops["Non-Existent Users"][] |
+[]        \T1/pcr/m/n/10 , NonExistentUsers = Extprops["Non-Existent Users"][] 
  []
 
 
 Overfull \hbox (3.0pt too wide) in paragraph at lines 754--754
-[]        \T1/pcr/m/n/10 , SuccessfulLogins = Extprops["Successful Logins"][] |
+[]        \T1/pcr/m/n/10 , SuccessfulLogins = Extprops["Successful Logins"][] 
  []
 
 
 Overfull \hbox (57.0pt too wide) in paragraph at lines 754--754
-[]        \T1/pcr/m/n/10 , SuccessfulUserLogons = Extprops["Successful User Logons"][] |
+[]        \T1/pcr/m/n/10 , SuccessfulUserLogons = Extprops["Successful User Logons"][] 
  []
 
 
 Overfull \hbox (3.0pt too wide) in paragraph at lines 754--754
-[]        \T1/pcr/m/n/10 , FailedUserLogons= Extprops["Failed User Logons"][] |
+[]        \T1/pcr/m/n/10 , FailedUserLogons= Extprops["Failed User Logons"][] 
  []
 
 
 Overfull \hbox (3.0pt too wide) in paragraph at lines 754--754
-[]        \T1/pcr/m/n/10 , OccuringDataCenter = Extprops.OccuringDatacenter[] |
+[]        \T1/pcr/m/n/10 , OccuringDataCenter = Extprops.OccuringDatacenter[] 
  []
 
 [36]
 Overfull \hbox (57.0pt too wide) in paragraph at lines 773--773
-[]        \T1/pcr/m/n/10 , format\_datetime(TimeGenerated, "MM/dd/yyyy hh:mm:ss tt")[] |
+[]        \T1/pcr/m/n/10 , format\_datetime(TimeGenerated, "MM/dd/yyyy hh:mm:ss tt")[] 
  []
 
 
 Overfull \hbox (39.0pt too wide) in paragraph at lines 773--773
-[]        \T1/pcr/m/n/10 , format\_datetime(TimeGenerated, "MM/dd/yyyy HH:MM:ss")[] |
+[]        \T1/pcr/m/n/10 , format\_datetime(TimeGenerated, "MM/dd/yyyy HH:MM:ss")[] 
  []
 
 
 Overfull \hbox (69.0pt too wide) in paragraph at lines 773--773
-[]        \T1/pcr/m/n/10 , format\_datetime(TimeGenerated, "MM/dd/yyyy HH:mm:ss.ffff")[] |
+[]        \T1/pcr/m/n/10 , format\_datetime(TimeGenerated, "MM/dd/yyyy HH:mm:ss.ffff")[] 
  []
 
 
 Overfull \hbox (21.0pt too wide) in paragraph at lines 788--788
-[]\T1/pcr/m/n/10 | evaluate activity\_engagement(user\_Id, timestamp, 1d, 28d)[] |
+[]\T1/pcr/m/n/10 | evaluate activity\_engagement(user\_Id, timestamp, 1d, 28d)[] 
  []
 
 
 Overfull \hbox (21.0pt too wide) in paragraph at lines 788--788
-[]\T1/pcr/m/n/10 | where timestamp > ago(62d) // remove tail with partial data[] |
+[]\T1/pcr/m/n/10 | where timestamp > ago(62d) // remove tail with partial data[] 
  []
 
 
 Overfull \hbox (261.0pt too wide) in paragraph at lines 794--794
-[]\T1/pcr/m/n/10 | evaluate new\_activity\_metrics(session\_Id, timestamp, startofday(ago(7d)), startofday(now()), 1d)[] |
+[]\T1/pcr/m/n/10 | evaluate new\_activity\_metrics(session\_Id, timestamp, startofday(ago(7d)), startofday(now()), 1d)[] 
  []
 
 
 Overfull \hbox (67.76031pt too wide) in paragraph at lines 796--798
-[]\T1/cmr/m/n/10 New Users, Re-turn-ing and Churned https://docs.microsoft.com/en-us/azure/kusto/query/new-|
+[]\T1/cmr/m/n/10 New Users, Re-turn-ing and Churned https://docs.microsoft.com/en-us/azure/kusto/query/new-
  []
 
 
 Overfull \hbox (375.0pt too wide) in paragraph at lines 800--800
-[]\T1/pcr/m/n/10 T | evaluate new\_activity\_metrics(id, datetime\_column, startofday(ago(30d)), startofday(now()), 1d, dim1, dim2, dim3)[] |
+[]\T1/pcr/m/n/10 T | evaluate new\_activity\_metrics(id, datetime\_column, startofday(ago(30d)), startofday(now()), 1d, dim1, dim2, dim3)[] 
  []
 
 [37]
 Overfull \hbox (99.0pt too wide) in paragraph at lines 870--870
-[]\T1/pcr/m/n/10 | where timestamp >= startofmonth(now() - timeRange - 2 * monthDefinition)[] |
+[]\T1/pcr/m/n/10 | where timestamp >= startofmonth(now() - timeRange - 2 * monthDefinition)[] 
  []
 
 
 Overfull \hbox (153.0pt too wide) in paragraph at lines 870--870
-[]\T1/pcr/m/n/10 let churnSeriesWithHllsToInclude = materialize(range d from 0d to timeRange step 1d[] |
+[]\T1/pcr/m/n/10 let churnSeriesWithHllsToInclude = materialize(range d from 0d to timeRange step 1d[] 
  []
 
 
 Overfull \hbox (3.0pt too wide) in paragraph at lines 870--870
-[]\T1/pcr/m/n/10 | extend LastMonth = Day - monthDefinition - totimespan(R)[] |
+[]\T1/pcr/m/n/10 | extend LastMonth = Day - monthDefinition - totimespan(R)[] 
  []
 
 
 Overfull \hbox (225.0pt too wide) in paragraph at lines 870--870
-[]\T1/pcr/m/n/10 | summarize ThisMonth = hll\_merge(ThisMonthHlls), LastMonth = hll\_merge(LastMonthHlls) by Day[] |
+[]\T1/pcr/m/n/10 | summarize ThisMonth = hll\_merge(ThisMonthHlls), LastMonth = hll\_merge(LastMonthHlls) by Day[] 
  []
 
 
 Overfull \hbox (237.0pt too wide) in paragraph at lines 870--870
-[]\T1/pcr/m/n/10 | extend ChurnedUsers = -1 * (dcount\_hll(LastMonth) - s1) // Last Months Users - Returning Users[] |
+[]\T1/pcr/m/n/10 | extend ChurnedUsers = -1 * (dcount\_hll(LastMonth) - s1) // Last Months Users - Returning Users[] 
  []
 
 
 Overfull \hbox (435.0pt too wide) in paragraph at lines 870--870
-[]\T1/pcr/m/n/10 | project Day, ["Active Users"] = s1 + NewUsers, ["Returning Users"] = s1, ["Lost Users"] = ChurnedUsers, ["New Users"] = NewUsers[] |
+[]\T1/pcr/m/n/10 | project Day, ["Active Users"] = s1 + NewUsers, ["Returning Users"] = s1, ["Lost Users"] = ChurnedUsers, ["New Users"] = NewUsers[] 
  []
 
 
 Overfull \hbox (369.0pt too wide) in paragraph at lines 908--908
-[]\T1/pcr/m/n/10 // Finally, calculate the desired metric for each cohort. In this sample we calculate distinct users but you can change[] |
+[]\T1/pcr/m/n/10 // Finally, calculate the desired metric for each cohort. In this sample we calculate distinct users but you can change[] 
  []
 
 [38]
 Overfull \hbox (159.0pt too wide) in paragraph at lines 908--908
-[]\T1/pcr/m/n/10 // this to any other metric that would measure the engagement of the cohort members.[] |
+[]\T1/pcr/m/n/10 // this to any other metric that would measure the engagement of the cohort members.[] 
  []
 
 
 Overfull \hbox (27.0pt too wide) in paragraph at lines 908--908
-[]\T1/pcr/m/n/10 // Calculate the retention percentage for each cohort by weeks[] |
+[]\T1/pcr/m/n/10 // Calculate the retention percentage for each cohort by weeks[] 
  []
 
 ))) [39] [40] 
 enddocument/afterlastpage (AED): lastpage setting LastPage.
-(c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.aux)
+(c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: 25697E78D45D77F75409CC412EBF1776;6836.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 28147 strings out of 467867
- 570130 string characters out of 5414462
- 1417135 words of memory out of 5000000
- 56552 multiletter control sequences out of 15000+600000
+ 28417 strings out of 467867
+ 574732 string characters out of 5414462
+ 1420015 words of memory out of 5000000
+ 56614 multiletter control sequences out of 15000+600000
  642218 words of font info for 70 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 125i,7n,121p,1294b,1561s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 125i,8n,121p,1300b,1561s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\eccc1000.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti0900.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0900.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx0900.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbi1000.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1000.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\Wilco.Sievers\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1728.pk><C:/Users/Wilco.Sievers/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb>
-Output written on "c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\Latex\4sight-learning-notes\out\main.pdf" (40 pages, 203121 bytes).
+Output written on "c:\Users\Wilco.Sievers\OneDrive - 4Sight Holdings Ltd\Documents\GitHub\latex-notes\4sight-learning-notes\out\main.pdf" (40 pages, 1577196 bytes).
 PDF statistics:
- 549 PDF objects out of 1000 (max. 8388607)
- 0 named destinations out of 1000 (max. 500000)
- 51 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1009 PDF objects out of 1200 (max. 8388607)
+ 204 named destinations out of 1000 (max. 500000)
+ 427 words of extra memory for PDF output out of 10000 (max. 10000000)
 

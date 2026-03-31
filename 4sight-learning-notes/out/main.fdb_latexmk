@@ -1,18 +1,18 @@
 # Fdb version 4
-["biber out/main"] 1774858085.17344 "out/main.bcf" "out/main.bbl" "out/main" 1774858108.86586 0
-  "out/main.bcf" 1774858108 108673 56b528da4ad9135d9f3e8607d2f118c9 "pdflatex"
+["biber out/main"] 1774860512.45478 "out/main.bcf" "out/main.bbl" "out/main" 1774860523.7417 0
+  "out/main.bcf" 1774860523 108673 56b528da4ad9135d9f3e8607d2f118c9 "pdflatex"
   "report.bib" 1774857835 455 12ad8b0ce6c9aa52b8cee4c33dad4fea ""
   (generated)
   "out/main.bbl"
   "out/main.blg"
   (rewritten before read)
-["makeindex out/main.idx"] 1774858084.79816 "out/main.idx" "out/main.ind" "out/main" 1774858108.8649 0
-  "out/main.idx" 1774858107 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+["makeindex out/main.idx"] 1774860512.09419 "out/main.idx" "out/main.ind" "out/main" 1774860523.74074 0
+  "out/main.idx" 1774860521 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
   (generated)
   "out/main.ilg"
   "out/main.ind"
   (rewritten before read)
-["pdflatex"] 1774858106.65158 "c:/Users/Wilco.Sievers/OneDrive - 4Sight Holdings Ltd/Documents/GitHub/Latex/4sight-learning-notes/main.tex" "out/main.pdf" "main" 1774858108.86709 0
+["pdflatex"] 1774860520.67826 "c:/Users/Wilco.Sievers/OneDrive - 4Sight Holdings Ltd/Documents/GitHub/latex-notes/4sight-learning-notes/main.tex" "out/main.pdf" "main" 1774860523.74295 0
   "C:/Users/Wilco.Sievers/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1774858061 82507 a9eef8696c92627b87e9975edea03b2a ""
   "C:/Users/Wilco.Sievers/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecbi1000.pk" 1774858073 34112 98abf23e612aea715e9b1b9e474be870 ""
   "C:/Users/Wilco.Sievers/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecbx0900.pk" 1774858070 22504 605b05a61b7f7380bf94acc049628f29 ""
@@ -197,16 +197,17 @@
   "Chapters/any-logic/In3Days/introduction/Figures/MethodsOfSimulation.png" 1774857835 88665 5f5c673d1c5671999366928aaa90f67c ""
   "Chapters/any-logic/In3Days/introduction/Figures/levels_of_abstraction.png" 1774857835 180468 7cf33548da3bfbbeeb0b51867b2441c1 ""
   "Chapters/any-logic/In3Days/system-dynamics-modelling/.main.tex" 1774857835 996 ef7b503e1f229336e859e24e5ab24b63 ""
-  "Style/UCT_Style.sty" 1774857835 6937 6539dcf5d29769bd39bf5ba861b71203 ""
-  "c:/Users/Wilco.Sievers/OneDrive - 4Sight Holdings Ltd/Documents/GitHub/Latex/4sight-learning-notes/main.tex" 1774857835 458 44b7126a6f67c96dc718799482f29362 ""
-  "main.tex" 1774857835 458 44b7126a6f67c96dc718799482f29362 ""
-  "out/main.aux" 1774858108 9133 4bc7e143f962b5c9868c97053669654b "pdflatex"
-  "out/main.bbl" 1774858100 1881 47750431b6774fa4742fe70a263fee11 "biber out/main"
-  "out/main.ind" 1774858085 0 d41d8cd98f00b204e9800998ecf8427e "makeindex out/main.idx"
-  "out/main.lof" 1774858108 911 b653858d5e61c965b8fa8e44390d4ef4 "pdflatex"
-  "out/main.lot" 1774858108 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "out/main.run.xml" 1774858108 2341 364101e866c850854af3fef11bd8a4b2 "pdflatex"
-  "out/main.toc" 1774858108 4300 a2dda89fc719b56bc687fac4a360d4a8 "pdflatex"
+  "c:/Users/Wilco.Sievers/OneDrive - 4Sight Holdings Ltd/Documents/GitHub/latex-notes/4sight-learning-notes/main.tex" 1774860500 453 3d61a29f54cdc4b8347c0e2673632569 ""
+  "main.tex" 1774860500 453 3d61a29f54cdc4b8347c0e2673632569 ""
+  "out/main.aux" 1774860523 9133 4bc7e143f962b5c9868c97053669654b "pdflatex"
+  "out/main.bbl" 1774860514 1881 47750431b6774fa4742fe70a263fee11 "biber out/main"
+  "out/main.ind" 1774860512 0 d41d8cd98f00b204e9800998ecf8427e "makeindex out/main.idx"
+  "out/main.lof" 1774860523 911 b653858d5e61c965b8fa8e44390d4ef4 "pdflatex"
+  "out/main.lot" 1774860522 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "out/main.out" 1774860523 6836 25697e78d45d77f75409cc412ebf1776 "pdflatex"
+  "out/main.run.xml" 1774860523 2341 364101e866c850854af3fef11bd8a4b2 "pdflatex"
+  "out/main.toc" 1774860523 4300 a2dda89fc719b56bc687fac4a360d4a8 "pdflatex"
+  "wjs_report.sty" 1774857835 6937 6539dcf5d29769bd39bf5ba861b71203 ""
   (generated)
   "out/main.aux"
   "out/main.bcf"
@@ -215,6 +216,7 @@
   "out/main.log"
   "out/main.lot"
   "out/main.nlo"
+  "out/main.out"
   "out/main.pdf"
   "out/main.run.xml"
   "out/main.toc"
