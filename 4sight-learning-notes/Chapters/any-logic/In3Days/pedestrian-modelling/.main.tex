@@ -1,0 +1,94 @@
+In pedestrian modelling, pedestrians follow well‑established behavioral rules: they move at defined speeds, avoid obstacles and other people, and adjust their spacing and pace based on surrounding crowd conditions. Pedestrian simulations can evaluate metrics such as travel time between points, particularly under peak congestion, and use imported layouts and 3D visualizations to clearly present flow analysis results.
+
+AnyLogic can help estimate:
+
+\begin{itemize}
+    \item Time and throughput calculation.
+    \item Pedestrian traffic impact analysis.
+    \item Evacuation analysis.
+\end{itemize}
+
+As an example an airport model is built. The pedestrian library in AnyLogic:
+
+\begin{itemize}
+    \item Traditional discrete-event and queuing models are often unsuitable for environments with high pedestrian density.
+    \item The AnyLogic Pedestrian Library models pedestrian flows in continuous, physical spaces where individuals interact with obstacles and with each other.
+    \item This approach enables analysis of pedestrian density, service point performance under load, dwell times, and the identification of congestion or operational issues.
+\end{itemize}
+
+\subsubsection{Pedestrian flow library}
+The walls:
+\begin{itemize}
+    \item \textbf{Wall:} Use this shape to draw exterior and interior walls.
+    \item \textbf{Rectangular Wal}: Use this shape to draw rectangular areas such as working spaces that aren’t accessible by pedestrians.
+    \item \textbf{Circular Wall}: Use this shape to draw circular obstacles such as columns, pools, and fountains.
+\end{itemize}
+
+
+The the line:
+
+\begin{itemize}
+    \item Target Line elements: Your model's target line elements and space markup shapes must lie within the walls. If any of your model's space markup shapes touch a wall, the “Exception during the discrete event execution: Unreachable target…” error message may display at the model runtime.
+\end{itemize}
+
+
+You will use a flowchart to define the processes that take place in your pedestrian dynamics models. Your model’s pedestrians pass through a flowchart and perform the operations defined by the blocks.
+The most important Pedestrian Library blocks are:
+
+\begin{itemize}
+    \item \textbf{PedSource}: This block generates pedestrians much like Source generates agents in a regular Process Modeling Library flowchart. You will typically use this block as your pedestrian flow’s starting point.
+    \item \textbf{PedGoTo}: This block makes pedestrians go to a specified target.
+    \item \textbf{PedService}: This block simulates how pedestrians receive services at service points. \item \textbf{PedWait}: This block causes pedestrians to wait for a given time in a specified location. \item \textbf{PedSelectOutput}: This block uses specified conditions to route incoming pedestrians to several routes or processes. 
+    \item \textbf{PedSink}: This block disposes pedestrians and is usually the pedestrian flow's end point.
+\end{itemize}
+
+
+In pedestrian flow simulations, services are the objects – such as turnstiles, cash desks, ticket windows, and ticket machines – where pedestrians receive services. If a service is in use, the other pedestrians will wait in line until it is available.
+
+
+\begin{itemize}
+    \item \textbf{Service with Lines}: This markup shape defines a service such as a turnstile or a checkout area where pedestrians wait in a line until the service is available.
+    \item \textbf{Service with area}: This markup shape defines a service such as a ticket office or a bank office with an electronic queue where pedestrians wait in a neighboring office area until the service is available.
+\end{itemize}
+
+After you have drawn your model's services, you will define the pedestrian flow logic by adding the Pedestrian Library's \texttt{PedService} block to your flowchart.
+
+
+A pedestrian service can be a linear service or a point service.
+\begin{itemize}
+  \item Linear services (e.g., turnstiles) involve continuous pedestrian movement from the queue's start to its end.
+  \item Point services (e.g., ticket windows) operate at a fixed location where pedestrians wait for a defined service time.
+\end{itemize}
+
+Working with collection contents
+You can use the following functions to manage the collection's contents:
+
+\begin{itemize}
+    \item int size() - Returns the number of elements in the collection.
+    \item boolean isEmpty() - Returns true if the collection has no elements, false otherwise.
+    \item add(element ) - Appends the specified element to the end of this collection.
+    \item clear() - Removes all the collection’s elements.
+    \item get(int index) - Returns the element at the specified position in the collection.
+    \item boolean remove(element) - Removes the specified element from the collection if it is present. Returns true if the list contained the specified element.
+    \item boolean contains(element) - Returns true if this collection contains the specified element.
+\end{itemize}
+
+
+Dynamic events. We will now use dynamic events that schedule a model's user-defined actions to schedule departure and boarding actions. A model can have several instances of the same dynamic event scheduled concurrently, and they can be initialized by data that are stored in the event's parameters.
+
+You should use dynamic events in your model:
+\begin{itemize}
+    \item When you expect several events, performing similar actions, to be scheduled at the same time.
+    \item When your dynamic event's action depends on specific information.
+    \textbf{\textcolor{red}{\item[Notes]: Since AnyLogic represents a dynamic event as a Java class, your dynamic event's name should start with an uppercase letter.}}
+\end{itemize}
+
+\begin{figure}
+    \centering
+    \includegraphics[width = \linewidth]{Figures/java-for-loops.png}
+    \caption{Java for loops}
+    \label{fig:AnyLogic-JavaForLoops}
+\end{figure}
+
+
+The model's \textbf{Startup code} executes at the model initialization's final stage after the model's blocks are constructed, connected, and initialized. This is a place for additional initialization and starting agent activities such as events.

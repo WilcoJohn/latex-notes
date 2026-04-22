@@ -1,19 +1,19 @@
 # Fdb version 4
-["biber out/main"] 1774860512.45478 "out/main.bcf" "out/main.bbl" "out/main" 1774860523.7417 0
-  "out/main.bcf" 1774860523 108673 56b528da4ad9135d9f3e8607d2f118c9 "pdflatex"
+["biber out/main"] 0 "out/main.bcf" "out/main.bbl" "out/main" 1776840898.7391 -1
+  "out/main.bcf" 1776840898 108673 56b528da4ad9135d9f3e8607d2f118c9 "pdflatex"
   "report.bib" 1774857835 455 12ad8b0ce6c9aa52b8cee4c33dad4fea ""
   (generated)
   "out/main.bbl"
   "out/main.blg"
   (rewritten before read)
-["makeindex out/main.idx"] 1774860512.09419 "out/main.idx" "out/main.ind" "out/main" 1774860523.74074 0
-  "out/main.idx" 1774860521 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+["makeindex out/main.idx"] 1776838079.82676 "out/main.idx" "out/main.ind" "out/main" 1776840898.73828 0
+  "out/main.idx" 1776840896 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
   (generated)
   "out/main.ilg"
   "out/main.ind"
   (rewritten before read)
-["pdflatex"] 1774860520.67826 "c:/Users/Wilco.Sievers/OneDrive - 4Sight Holdings Ltd/Documents/GitHub/latex-notes/4sight-learning-notes/main.tex" "out/main.pdf" "main" 1774860523.74295 0
-  "C:/Users/Wilco.Sievers/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1774858061 82507 a9eef8696c92627b87e9975edea03b2a ""
+["pdflatex"] 1776840895.97685 "c:/Users/Wilco.Sievers/OneDrive - 4Sight Holdings Ltd/Documents/GitHub/latex-notes/4sight-learning-notes/main.tex" "out/main.pdf" "main" 1776840898.74023 0
+  "C:/Users/Wilco.Sievers/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1776144323 86068 ecdcc1876d169dc9a3f6be1adcfa7b6f ""
   "C:/Users/Wilco.Sievers/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecbi1000.pk" 1774858073 34112 98abf23e612aea715e9b1b9e474be870 ""
   "C:/Users/Wilco.Sievers/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecbx0900.pk" 1774858070 22504 605b05a61b7f7380bf94acc049628f29 ""
   "C:/Users/Wilco.Sievers/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecbx1000.pk" 1774858076 25420 eea4c1ddc76e20e029362b799c40d114 ""
@@ -174,7 +174,6 @@
   "C:/Users/Wilco.Sievers/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/svgnam.def" 1729265222 4705 34614fec2d4cfd7794c82198c9076871 ""
   "C:/Users/Wilco.Sievers/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/Wilco.Sievers/AppData/Local/Programs/MiKTeX/tex/latex/xkeyval/xkeyval.sty" 1656236919 4937 4ce600ce9bd4ec84d0250eb6892fcf4f ""
-  "Chapters/.main.tex" 1774857835 170 49cd05cf1fab0d93b0ba4eb441829e7d ""
   "Chapters//Microsoft//power-automate//Figures/DMAIC.png" 1774857835 100524 8eed2f1acfb99a9fc4a063aea71b949a ""
   "Chapters/LinkedIn-Learning/.main.tex" 1774857835 52 27cfc86adcbfb3f62c59d352bc834728 ""
   "Chapters/LinkedIn-Learning/six-sigma/.main.tex" 1774857835 128 22835c350df7be01862475818716822f ""
@@ -187,8 +186,8 @@
   "Chapters/Microsoft/power-automate/.main.tex" 1774857835 3107 1a23781c3916e578c68395ffd170559e ""
   "Chapters/Microsoft/power-automate/Figures/power-mining-vs-task-mining.png" 1774857835 109291 f2b64a1bfe29e2109ec39bb06bd37acb ""
   "Chapters/Microsoft/power-automate/Figures/power-mining.png" 1774857835 119601 6324d6121cb87bf651490252d34cc53e ""
-  "Chapters/any-logic/.main.tex" 1774857835 379 b8a15b5a2eceee70544f16806c16cd35 ""
-  "Chapters/any-logic/In3Days/agent-based-modelling/.main.tex" 1774857835 3374 535d95444cb74d967628854d2d011a28 ""
+  "Chapters/any-logic/.main.tex" 1776761335 465 7149b21de15c15bd4dd1d90a0fcad0d5 ""
+  "Chapters/any-logic/In3Days/agent-based-modelling/.main.tex" 1776761855 3377 7f142ba399d21a35784aab041665f146 ""
   "Chapters/any-logic/In3Days/agent-based-modelling/Figures/AnyLogic_Control1.png" 1774857835 99071 ed8b522626315b4039995fb757a33e2c ""
   "Chapters/any-logic/In3Days/agent-based-modelling/Figures/AnyLogic_Control2.png" 1774857835 98430 09b4b2715c786268c25801e14eaa51fa ""
   "Chapters/any-logic/In3Days/agent-based-modelling/Figures/CollectionOfStuff.png" 1774857835 301241 849412ceda38f73c1d6b3ecde2f4d909 ""
@@ -196,17 +195,19 @@
   "Chapters/any-logic/In3Days/introduction/.main.tex" 1774857835 2133 c3315439d321f9634f7b351ff09363dc ""
   "Chapters/any-logic/In3Days/introduction/Figures/MethodsOfSimulation.png" 1774857835 88665 5f5c673d1c5671999366928aaa90f67c ""
   "Chapters/any-logic/In3Days/introduction/Figures/levels_of_abstraction.png" 1774857835 180468 7cf33548da3bfbbeeb0b51867b2441c1 ""
-  "Chapters/any-logic/In3Days/system-dynamics-modelling/.main.tex" 1774857835 996 ef7b503e1f229336e859e24e5ab24b63 ""
-  "c:/Users/Wilco.Sievers/OneDrive - 4Sight Holdings Ltd/Documents/GitHub/latex-notes/4sight-learning-notes/main.tex" 1774860500 453 3d61a29f54cdc4b8347c0e2673632569 ""
-  "main.tex" 1774860500 453 3d61a29f54cdc4b8347c0e2673632569 ""
-  "out/main.aux" 1774860523 9133 4bc7e143f962b5c9868c97053669654b "pdflatex"
-  "out/main.bbl" 1774860514 1881 47750431b6774fa4742fe70a263fee11 "biber out/main"
-  "out/main.ind" 1774860512 0 d41d8cd98f00b204e9800998ecf8427e "makeindex out/main.idx"
-  "out/main.lof" 1774860523 911 b653858d5e61c965b8fa8e44390d4ef4 "pdflatex"
-  "out/main.lot" 1774860522 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "out/main.out" 1774860523 6836 25697e78d45d77f75409cc412ebf1776 "pdflatex"
-  "out/main.run.xml" 1774860523 2341 364101e866c850854af3fef11bd8a4b2 "pdflatex"
-  "out/main.toc" 1774860523 4300 a2dda89fc719b56bc687fac4a360d4a8 "pdflatex"
+  "Chapters/any-logic/In3Days/pedestrian-modelling/.main.tex" 1776840889 6232 b7fd4c5e0effb8e5c88afb5b96783db2 ""
+  "Chapters/any-logic/In3Days/pedestrian-modelling/Figures/java-for-loops.png" 1776837866 87713 a723283c2d9851a4a3c74e6a5f23cc0d ""
+  "Chapters/any-logic/In3Days/system-dynamics-modelling/.main.tex" 1776761855 995 72777c0802135e1114353698afb896c0 ""
+  "c:/Users/Wilco.Sievers/OneDrive - 4Sight Holdings Ltd/Documents/GitHub/latex-notes/4sight-learning-notes/main.tex" 1776761467 620 3e028b30973b24b1131fa430be65418b ""
+  "main.tex" 1776761467 620 3e028b30973b24b1131fa430be65418b ""
+  "out/main.aux" 1776840898 9637 8809bab419aeec19509602af3f5ac9b0 "pdflatex"
+  "out/main.bbl" 1776761399 1881 47750431b6774fa4742fe70a263fee11 "biber out/main"
+  "out/main.ind" 1776838080 0 d41d8cd98f00b204e9800998ecf8427e "makeindex out/main.idx"
+  "out/main.lof" 1776840898 1006 d42ff37f0db5cc3131f3c59c1dcb1a1a "pdflatex"
+  "out/main.lot" 1776840897 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "out/main.out" 1776840898 7191 217a7956c5af288306efbaeed0274fdf "pdflatex"
+  "out/main.run.xml" 1776840898 2341 364101e866c850854af3fef11bd8a4b2 "pdflatex"
+  "out/main.toc" 1776840898 4496 31e352b389571f8633fd3a7932ccbc63 "pdflatex"
   "wjs_report.sty" 1774857835 6937 6539dcf5d29769bd39bf5ba861b71203 ""
   (generated)
   "out/main.aux"

@@ -17,31 +17,33 @@
 \contentsline {subsubsubsection}{\numberline {1.1.1.12}Visual management}{13}{subsubsubsection.1.1.1.12}%
 \contentsline {subsubsubsection}{\numberline {1.1.1.13}Gemba}{13}{subsubsubsection.1.1.1.13}%
 \contentsline {subsubsection}{\numberline {1.1.2}Green belt}{15}{subsubsection.1.1.2}%
-\contentsline {section}{\numberline {2}AnyLogic}{15}{section.2}%
-\contentsline {subsection}{\numberline {2.1}In3Days (book)}{15}{subsection.2.1}%
-\contentsline {subsubsection}{\numberline {2.1.1}Introduction}{15}{subsubsection.2.1.1}%
-\contentsline {subsubsection}{\numberline {2.1.2}Agent-based modelling}{16}{subsubsection.2.1.2}%
-\contentsline {subsubsection}{\numberline {2.1.3}System dynamics modelling}{19}{subsubsection.2.1.3}%
-\contentsline {subsubsection}{\numberline {2.1.4}Discrete event modelling}{19}{subsubsection.2.1.4}%
-\contentsline {section}{\numberline {3}Microsoft}{19}{section.3}%
-\contentsline {subsection}{\numberline {3.1}Power automate}{19}{subsection.3.1}%
-\contentsline {subsubsection}{\numberline {3.1.1}Process mining}{19}{subsubsection.3.1.1}%
-\contentsline {subsection}{\numberline {3.2}KQL}{21}{subsection.3.2}%
-\contentsline {subsubsection}{\numberline {3.2.1}Searching}{23}{subsubsection.3.2.1}%
-\contentsline {subsubsection}{\numberline {3.2.2}Time and timerange}{24}{subsubsection.3.2.2}%
-\contentsline {subsubsection}{\numberline {3.2.3}Where }{24}{subsubsection.3.2.3}%
-\contentsline {subsubsection}{\numberline {3.2.4}Take and Limit command}{25}{subsubsection.3.2.4}%
-\contentsline {subsubsection}{\numberline {3.2.5}Count operator }{25}{subsubsection.3.2.5}%
-\contentsline {subsubsection}{\numberline {3.2.6}Summarize}{25}{subsubsection.3.2.6}%
-\contentsline {subsubsection}{\numberline {3.2.7}Extend}{26}{subsubsection.3.2.7}%
-\contentsline {subsubsection}{\numberline {3.2.8}Project command}{27}{subsubsection.3.2.8}%
-\contentsline {subsubsection}{\numberline {3.2.9}Distinct}{28}{subsubsection.3.2.9}%
-\contentsline {subsubsection}{\numberline {3.2.10}Scalar operators}{29}{subsubsection.3.2.10}%
-\contentsline {subsubsection}{\numberline {3.2.11}String operators}{30}{subsubsection.3.2.11}%
-\contentsline {subsubsection}{\numberline {3.2.12}Extract}{32}{subsubsection.3.2.12}%
-\contentsline {subsubsection}{\numberline {3.2.13}Parse}{32}{subsubsection.3.2.13}%
-\contentsline {subsubsection}{\numberline {3.2.14}datetime arithmetic}{32}{subsubsection.3.2.14}%
-\contentsline {subsubsection}{\numberline {3.2.15}Between commands}{34}{subsubsection.3.2.15}%
-\contentsline {subsubsection}{\numberline {3.2.16}Todynamic }{35}{subsubsection.3.2.16}%
-\contentsline {subsubsection}{\numberline {3.2.17}format\_datetime}{36}{subsubsection.3.2.17}%
-\contentsline {subsubsection}{\numberline {3.2.18}Calculating KPIs}{37}{subsubsection.3.2.18}%
+\contentsline {section}{\numberline {2}Microsoft}{15}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Power automate}{15}{subsection.2.1}%
+\contentsline {subsubsection}{\numberline {2.1.1}Process mining}{15}{subsubsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.2}KQL}{17}{subsection.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.1}Searching}{18}{subsubsection.2.2.1}%
+\contentsline {subsubsection}{\numberline {2.2.2}Time and timerange}{19}{subsubsection.2.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.3}Where }{19}{subsubsection.2.2.3}%
+\contentsline {subsubsection}{\numberline {2.2.4}Take and Limit command}{20}{subsubsection.2.2.4}%
+\contentsline {subsubsection}{\numberline {2.2.5}Count operator }{21}{subsubsection.2.2.5}%
+\contentsline {subsubsection}{\numberline {2.2.6}Summarize}{21}{subsubsection.2.2.6}%
+\contentsline {subsubsection}{\numberline {2.2.7}Extend}{22}{subsubsection.2.2.7}%
+\contentsline {subsubsection}{\numberline {2.2.8}Project command}{22}{subsubsection.2.2.8}%
+\contentsline {subsubsection}{\numberline {2.2.9}Distinct}{24}{subsubsection.2.2.9}%
+\contentsline {subsubsection}{\numberline {2.2.10}Scalar operators}{24}{subsubsection.2.2.10}%
+\contentsline {subsubsection}{\numberline {2.2.11}String operators}{26}{subsubsection.2.2.11}%
+\contentsline {subsubsection}{\numberline {2.2.12}Extract}{27}{subsubsection.2.2.12}%
+\contentsline {subsubsection}{\numberline {2.2.13}Parse}{27}{subsubsection.2.2.13}%
+\contentsline {subsubsection}{\numberline {2.2.14}datetime arithmetic}{28}{subsubsection.2.2.14}%
+\contentsline {subsubsection}{\numberline {2.2.15}Between commands}{30}{subsubsection.2.2.15}%
+\contentsline {subsubsection}{\numberline {2.2.16}Todynamic }{30}{subsubsection.2.2.16}%
+\contentsline {subsubsection}{\numberline {2.2.17}format\_datetime}{32}{subsubsection.2.2.17}%
+\contentsline {subsubsection}{\numberline {2.2.18}Calculating KPIs}{32}{subsubsection.2.2.18}%
+\contentsline {section}{\numberline {3}AnyLogic}{35}{section.3}%
+\contentsline {subsection}{\numberline {3.1}In3Days (book)}{35}{subsection.3.1}%
+\contentsline {subsubsection}{\numberline {3.1.1}Introduction}{35}{subsubsection.3.1.1}%
+\contentsline {subsubsection}{\numberline {3.1.2}Agent-based modelling}{36}{subsubsection.3.1.2}%
+\contentsline {subsubsection}{\numberline {3.1.3}System dynamics modelling}{39}{subsubsection.3.1.3}%
+\contentsline {subsubsection}{\numberline {3.1.4}Discrete event modelling}{39}{subsubsection.3.1.4}%
+\contentsline {subsubsection}{\numberline {3.1.5}Pedestrian modeling}{39}{subsubsection.3.1.5}%
+\contentsline {subsubsection}{\numberline {3.1.6}Pedestrian flow library}{40}{subsubsection.3.1.6}%
